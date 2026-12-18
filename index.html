@@ -89,6 +89,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 .intake fieldset{border:1px solid #3B5446;border-radius:10px;padding:14px 16px;display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;margin:0}
 .intake legend{font-size:14px;font-weight:600;padding:0 6px}
 .intake .chk{display:flex;align-items:center;gap:10px;font-weight:400}.intake .chk input{width:18px;height:18px;accent-color:var(--gold)}
+.intake fieldset.lic{grid-template-columns:1fr 1fr;align-items:start}.intake .lic>div{display:grid;gap:8px}.intake .st{margin:0 0 2px;font-weight:700;color:var(--gold);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.intake input[type=file]{padding:10px;background:#0E2018;cursor:pointer}.intake .hint{font-weight:400;font-size:13px;color:#B9C2BC}.intake .flist{list-style:none;margin:-8px 0 0;padding:0;font-size:14px;color:#DCE2DC;text-align:left}.intake .flist li.bad{color:#F2A28F}
 .intake .hp{position:absolute;left:-9999px}
 .intake .btn{border:0;cursor:pointer;font-size:16px;justify-self:start}
 .intake .msg{margin:0;min-height:1.4em;color:var(--gold)}
@@ -247,6 +249,28 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <div class="row"><label>Your name<input name="name" required autocomplete="name"></label><label>Business or license name<input name="business" autocomplete="organization"></label></div>
 <div class="row"><label>Email<input name="email" type="email" required autocomplete="email"></label><label>Phone<input name="phone" type="tel" autocomplete="tel"></label></div>
 <div class="row"><label>Where are you today?<select name="stage" required><option value="">Choose one</option><option>Exploring, no license yet</option><option>Applying for a New Jersey license</option><option>Conditional license</option><option>Annual license, not open yet</option><option>Open and operating</option><option>Investor or buyer</option><option>Applying in Virginia</option></select></label><label>Town or county<input name="location"></label></div>
+<fieldset class="lic"><legend>What license class do you hold or plan to apply for? Check all that apply.</legend>
+<div><p class="st">New Jersey</p>
+<label class="chk"><input type="checkbox" name="license" value="NJ Class 1 Cultivator">Class 1: Cultivator</label>
+<label class="chk"><input type="checkbox" name="license" value="NJ Class 2 Manufacturer">Class 2: Manufacturer</label>
+<label class="chk"><input type="checkbox" name="license" value="NJ Class 3 Wholesaler">Class 3: Wholesaler</label>
+<label class="chk"><input type="checkbox" name="license" value="NJ Class 4 Distributor">Class 4: Distributor</label>
+<label class="chk"><input type="checkbox" name="license" value="NJ Class 5 Retailer">Class 5: Retailer</label>
+<label class="chk"><input type="checkbox" name="license" value="NJ Class 6 Delivery">Class 6: Delivery</label>
+<label class="chk"><input type="checkbox" name="license" value="NJ Testing laboratory">Testing laboratory</label>
+<label class="chk"><input type="checkbox" name="license" value="NJ Medical ATC">Medical ATC (Alternative Treatment Center)</label>
+<label class="chk"><input type="checkbox" name="license" value="NJ Microbusiness">It's a microbusiness license</label></div>
+<div><p class="st">Virginia</p>
+<label class="chk"><input type="checkbox" name="license" value="VA Microbusiness">Microbusiness</label>
+<label class="chk"><input type="checkbox" name="license" value="VA Retail store">Retail store</label>
+<label class="chk"><input type="checkbox" name="license" value="VA Cultivation facility">Cultivation facility</label>
+<label class="chk"><input type="checkbox" name="license" value="VA Processing facility">Processing facility</label>
+<label class="chk"><input type="checkbox" name="license" value="VA Transporter">Transporter</label>
+<label class="chk"><input type="checkbox" name="license" value="VA Delivery operator">Delivery operator</label>
+<label class="chk"><input type="checkbox" name="license" value="VA Testing facility">Testing facility</label>
+<p class="st" style="margin-top:12px">Other</p>
+<label class="chk"><input type="checkbox" name="license" value="Not sure yet">Not sure yet</label></div>
+</fieldset>
 <fieldset><legend>What do you need help with?</legend>
 <label class="chk"><input type="checkbox" name="needs" value="Township approval and zoning">Township approval and zoning</label>
 <label class="chk"><input type="checkbox" name="needs" value="State licensing or conversion">State licensing or conversion</label>
@@ -258,6 +282,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <label class="chk"><input type="checkbox" name="needs" value="Buying or selling a business">Buying or selling a business</label>
 </fieldset>
 <div class="row"><label>Timeline<select name="timeline"><option value="">Choose one</option><option>As soon as possible</option><option>Within 3 months</option><option>3 to 6 months</option><option>Just researching</option></select></label><label>How did you hear about us?<input name="source"></label></div>
+<label>Attach documents (optional)
+<input type="file" name="files" id="files" multiple accept=".pdf,.jpg,.jpeg,.png,.heic,.docx,.xlsx,.csv,.txt">
+<span class="hint">License, site plan, municipal resolution, floor plan and so on. Up to 5 files, 10 MB each: PDF, JPG, PNG, HEIC, Word (.docx), Excel (.xlsx), CSV or text. Files are checked before we open them.</span></label>
+<ul class="flist" id="flist"></ul>
 <label>Anything else we should know?<textarea name="notes" rows="4"></textarea></label>
 <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <button class="btn" type="submit">Book my first call</button>
@@ -275,15 +303,28 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 </div>
 </footer>
 <script>
-// Intake form. FORM_ENDPOINT is the Google Apps Script web app URL (see intake/SETUP.md).
+// Intake form. FORM_ENDPOINT is the Google Apps Script web app URL (see "Intake form/SETUP.md").
 const FORM_ENDPOINT="";
-document.getElementById('intake').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,m=f.querySelector('.msg'),b=f.querySelector('button');
+const OK_EXT=['pdf','jpg','jpeg','png','heic','docx','xlsx','csv','txt'],MAX_FILES=5,MAX_MB=10;
+const fin=document.getElementById('files'),fl=document.getElementById('flist');
+function checkFiles(){const out=[];fl.innerHTML='';const fs=[...fin.files];
+ if(fs.length>MAX_FILES)out.push('Please attach '+MAX_FILES+' files or fewer.');
+ for(const f of fs){const ext=(f.name.split('.').pop()||'').toLowerCase();let bad='';
+  if(!OK_EXT.includes(ext))bad='file type not accepted';else if(f.size>MAX_MB*1048576)bad='over '+MAX_MB+' MB';else if(!f.size)bad='empty file';
+  const li=document.createElement('li');li.textContent=f.name+' ('+(f.size/1048576).toFixed(1)+' MB)'+(bad?' – '+bad:'');if(bad){li.className='bad';out.push(f.name+': '+bad)}fl.appendChild(li)}
+ return out}
+fin.addEventListener('change',checkFiles);
+const b64=f=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(String(r.result).split(',')[1]);r.onerror=no;r.readAsDataURL(f)});
+document.getElementById('intake').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,m=f.querySelector('.msg'),b=f.querySelector('button[type=submit]');m.textContent='';
 if(f.website.value)return;
 for(const el of f.querySelectorAll('[required]')){if(!el.value.trim()||(el.type==='email'&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value))){m.textContent='Please fill in your name, a valid email and where you are today.';el.focus();return}}
-const d=new FormData(f);const needs=d.getAll('needs').join('; ');const data={};for(const [k,v] of d.entries())if(k!=='needs'&&k!=='website')data[k]=v;data.needs=needs;
-if(!FORM_ENDPOINT){const body=Object.entries(data).map(([k,v])=>k+': '+v).join('\n');location.href='mailto:info@topcola.co?subject='+encodeURIComponent('First call: '+(data.business||data.name))+'&body='+encodeURIComponent(body);return}
-b.disabled=true;m.textContent='Sending…';
-try{await fetch(FORM_ENDPOINT,{method:'POST',mode:'no-cors',body:new URLSearchParams(data)});f.reset();m.textContent="Thanks! Check your inbox for our services guide. We'll reach out within one business day."}
+const fileErr=checkFiles();if(fileErr.length){m.textContent=fileErr[0];fin.focus();return}
+const d=new FormData(f);const data={};for(const [k,v] of d.entries())if(!['needs','license','website','files'].includes(k))data[k]=v;
+data.needs=d.getAll('needs').join('; ');data.license=d.getAll('license').join('; ');
+if(!FORM_ENDPOINT){const body=Object.entries(data).map(([k,v])=>k+': '+v).join('\n')+(fin.files.length?'\n\n(Please attach your files to this email.)':'');location.href='mailto:info@topcola.co?subject='+encodeURIComponent('First call: '+(data.business||data.name))+'&body='+encodeURIComponent(body);return}
+b.disabled=true;m.textContent=fin.files.length?'Uploading…':'Sending…';
+try{const files=[];for(const x of fin.files)files.push({name:x.name,type:x.type,data:await b64(x)});data.files=JSON.stringify(files);
+ await fetch(FORM_ENDPOINT,{method:'POST',mode:'no-cors',body:new URLSearchParams(data)});f.reset();fl.innerHTML='';m.textContent="Thanks! Check your inbox for our services guide. We'll reach out within one business day."}
 catch(err){m.textContent='Something went wrong. Please email info@topcola.co.'}finally{b.disabled=false}});
 </script>
 </body>
