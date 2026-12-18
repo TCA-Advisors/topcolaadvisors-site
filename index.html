@@ -81,6 +81,19 @@ h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:14px}
 .mail{font-size:20px;font-weight:600;margin-top:16px}
 footer{background:var(--ink);color:#B9C2BC;font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;padding-bottom:22px}
+.intake{max-width:720px;margin:0 auto;text-align:left;display:grid;gap:16px}
+.intake .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.intake label{display:grid;gap:6px;font-size:14px;font-weight:600;color:var(--frost)}
+.intake input,.intake select,.intake textarea{font:inherit;font-weight:400;font-size:16px;padding:11px 13px;border-radius:9px;border:1px solid #3B5446;background:#0E2018;color:var(--frost);width:100%;box-sizing:border-box}
+.intake input:focus,.intake select:focus,.intake textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+.intake fieldset{border:1px solid #3B5446;border-radius:10px;padding:14px 16px;display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;margin:0}
+.intake legend{font-size:14px;font-weight:600;padding:0 6px}
+.intake .chk{display:flex;align-items:center;gap:10px;font-weight:400}.intake .chk input{width:18px;height:18px;accent-color:var(--gold)}
+.intake .hp{position:absolute;left:-9999px}
+.intake .btn{border:0;cursor:pointer;font-size:16px;justify-self:start}
+.intake .msg{margin:0;min-height:1.4em;color:var(--gold)}
+.contact .mail a{color:var(--gold)}
+@media(max-width:640px){.intake .row,.intake fieldset{grid-template-columns:1fr}}
 @media(max-width:860px){.hero .wrap,.paths,.prices,.who{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.seal{max-width:260px;order:-1}.hero .wrap{padding-top:40px}nav a:not(.btn){display:none}}
 </style>
 </head>
@@ -229,9 +242,28 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <section id="contact" class="contact">
 <div class="wrap">
 <h2>Let's get you open.</h2>
-<p>Tell us where you are in the process and we'll set up a first call.</p>
-<a class="btn" href="mailto:info@topcola.co?subject=First%20call">Email us</a>
-<p class="mail">info@topcola.co</p>
+<p>Tell us where you are. You'll get our services guide by email right away, and we'll reach out within one business day to set up a free 20-minute call.</p>
+<form id="intake" class="intake" novalidate>
+<div class="row"><label>Your name<input name="name" required autocomplete="name"></label><label>Business or license name<input name="business" autocomplete="organization"></label></div>
+<div class="row"><label>Email<input name="email" type="email" required autocomplete="email"></label><label>Phone<input name="phone" type="tel" autocomplete="tel"></label></div>
+<div class="row"><label>Where are you today?<select name="stage" required><option value="">Choose one</option><option>Exploring, no license yet</option><option>Applying for a New Jersey license</option><option>Conditional license</option><option>Annual license, not open yet</option><option>Open and operating</option><option>Investor or buyer</option><option>Applying in Virginia</option></select></label><label>Town or county<input name="location"></label></div>
+<fieldset><legend>What do you need help with?</legend>
+<label class="chk"><input type="checkbox" name="needs" value="Township approval and zoning">Township approval and zoning</label>
+<label class="chk"><input type="checkbox" name="needs" value="State licensing or conversion">State licensing or conversion</label>
+<label class="chk"><input type="checkbox" name="needs" value="Vendors and build-out">Vendors and build-out</label>
+<label class="chk"><input type="checkbox" name="needs" value="Inspection and opening day">Inspection and opening day</label>
+<label class="chk"><input type="checkbox" name="needs" value="Operations and margins">Operations and margins</label>
+<label class="chk"><input type="checkbox" name="needs" value="Software and AI tools">Software and AI tools</label>
+<label class="chk"><input type="checkbox" name="needs" value="Virginia license application (Green Tape)">Virginia license application (Green Tape)</label>
+<label class="chk"><input type="checkbox" name="needs" value="Buying or selling a business">Buying or selling a business</label>
+</fieldset>
+<div class="row"><label>Timeline<select name="timeline"><option value="">Choose one</option><option>As soon as possible</option><option>Within 3 months</option><option>3 to 6 months</option><option>Just researching</option></select></label><label>How did you hear about us?<input name="source"></label></div>
+<label>Anything else we should know?<textarea name="notes" rows="4"></textarea></label>
+<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn" type="submit">Book my first call</button>
+<p class="msg" role="status" aria-live="polite"></p>
+</form>
+<p class="mail">Prefer email? <a href="mailto:info@topcola.co">info@topcola.co</a></p>
 </div>
 </section>
 </main>
@@ -242,5 +274,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <span>info@topcola.co</span>
 </div>
 </footer>
+<script>
+// Intake form. FORM_ENDPOINT is the Google Apps Script web app URL (see intake/SETUP.md).
+const FORM_ENDPOINT="";
+document.getElementById('intake').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,m=f.querySelector('.msg'),b=f.querySelector('button');
+if(f.website.value)return;
+for(const el of f.querySelectorAll('[required]')){if(!el.value.trim()||(el.type==='email'&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value))){m.textContent='Please fill in your name, a valid email and where you are today.';el.focus();return}}
+const d=new FormData(f);const needs=d.getAll('needs').join('; ');const data={};for(const [k,v] of d.entries())if(k!=='needs'&&k!=='website')data[k]=v;data.needs=needs;
+if(!FORM_ENDPOINT){const body=Object.entries(data).map(([k,v])=>k+': '+v).join('\n');location.href='mailto:info@topcola.co?subject='+encodeURIComponent('First call: '+(data.business||data.name))+'&body='+encodeURIComponent(body);return}
+b.disabled=true;m.textContent='Sending…';
+try{await fetch(FORM_ENDPOINT,{method:'POST',mode:'no-cors',body:new URLSearchParams(data)});f.reset();m.textContent="Thanks! Check your inbox for our services guide. We'll reach out within one business day."}
+catch(err){m.textContent='Something went wrong. Please email info@topcola.co.'}finally{b.disabled=false}});
+</script>
 </body>
 </html>
