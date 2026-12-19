@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img">
+<style>
+.bob{animation:bob 4s ease-in-out infinite;transform-origin:120px 200px}
+.eye{animation:blink 5s infinite;transform-origin:center;transform-box:fill-box}
+.ring{transform-origin:120px 120px;animation:spin 20s linear infinite}
+.chev{animation:rise 2.4s ease-in-out infinite;transform-box:fill-box}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-4px) rotate(-1.5deg)}}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes rise{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-3px)}}
+</style>
+<circle cx="120" cy="120" r="116" fill="#12291F"/>
+<circle class="ring" cx="120" cy="120" r="110" fill="none" stroke="#D4AF5A" stroke-width="5" stroke-dasharray="560 131" stroke-linecap="round"/>
+<clipPath id="c"><circle cx="120" cy="120" r="106"/></clipPath>
+<g clip-path="url(#c)"><g class="bob">
+<path d="M42 240 C46 190 80 172 120 172 C160 172 194 190 198 240 Z" fill="#1E4D36" stroke="#0B0F0D" stroke-width="4"/>
+<path d="M100 174 L120 198 L140 174" fill="#F4F1E8" stroke="#0B0F0D" stroke-width="4" stroke-linejoin="round"/>
+
+<g class="chev" fill="none" stroke="#D4AF5A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><polyline points="152,206 159,201 166,206"/><polyline points="152,214 159,209 166,214"/></g>
+<rect x="106" y="146" width="28" height="30" rx="10" fill="#EADFC8" stroke="#0B0F0D" stroke-width="4"/>
+<ellipse cx="74" cy="112" rx="10" ry="14" fill="#EADFC8" stroke="#0B0F0D" stroke-width="4"/>
+<ellipse cx="166" cy="112" rx="10" ry="14" fill="#EADFC8" stroke="#0B0F0D" stroke-width="4"/>
+<ellipse cx="120" cy="108" rx="46" ry="54" fill="#F4F1E8" stroke="#0B0F0D" stroke-width="4"/>
+<path d="M72 102 C68 62 96 46 124 48 C152 50 172 66 168 102 C160 84 146 76 126 78 C112 68 92 74 84 92 Z" fill="#0B0F0D"/><path d="M84 92 C96 74 116 70 128 80" fill="none" stroke="#2A3A32" stroke-width="3" stroke-linecap="round"/>
+<ellipse class="eye" cx="102" cy="108" rx="5" ry="6.5" fill="#0B0F0D"/>
+<ellipse class="eye" cx="138" cy="108" rx="5" ry="6.5" fill="#0B0F0D"/>
+<path d="M92 94 Q102 88 112 93 M128 93 Q138 88 148 94" fill="none" stroke="#0B0F0D" stroke-width="4" stroke-linecap="round"/>
+<path d="M118 112 Q114 126 122 128" fill="none" stroke="#0B0F0D" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M104 138 Q120 152 136 138" fill="none" stroke="#0B0F0D" stroke-width="4" stroke-linecap="round"/>
+<circle cx="92" cy="128" r="6" fill="#D4AF5A" opacity=".35"/><circle cx="148" cy="128" r="6" fill="#D4AF5A" opacity=".35"/>
+
+</g></g></svg>
