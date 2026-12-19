@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /links/
 Sitemap: https://topcola.co/sitemap.xml
