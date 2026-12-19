@@ -121,8 +121,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 .usmap{width:100%;height:auto;display:block}.usmap path[data-s]{stroke:none;cursor:pointer;transition:opacity .15s}.usmap path[data-s]:hover,.usmap path[data-s]:focus{opacity:.75;outline:none}.usmap path.on{stroke:var(--text);stroke-width:2}
 .usmap .borders{stroke:var(--bg);stroke-width:1;stroke-linejoin:round}
 .adult{fill:#1F7A4D;background:#1F7A4D}.motion{fill:#D4AF5A;background:#D4AF5A}.medical{fill:#7FB89A;background:#7FB89A}.limited{fill:#C9D3CC;background:#C9D3CC}.none{fill:#8C8F8D;background:#8C8F8D}
-.legend{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:8px}.legend li{display:flex;align-items:center;gap:10px;font-size:15px}.legend i{width:16px;height:16px;border-radius:4px;flex:none}.legend i.boots{background:#0B0F0D;border:3px solid #D4AF5A;border-radius:50%;width:16px;height:16px;box-sizing:border-box}
-.usmap .boot{fill:#0B0F0D;stroke:#D4AF5A;stroke-width:3;pointer-events:none}
+.legend{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:8px}.legend li{display:flex;align-items:center;gap:10px;font-size:15px}.legend i{width:16px;height:16px;border-radius:4px;flex:none}.legend i.boots{background:#0B0F0D;border:3px solid #FFFFFF;box-shadow:0 0 0 1.5px #0B0F0D;border-radius:50%;width:16px;height:16px;box-sizing:border-box}
+.usmap .boot{fill:#0B0F0D;stroke:#FFFFFF;stroke-width:3;pointer-events:none}.usmap .bootedge{fill:#0B0F0D;pointer-events:none}
 .stinfo{border:1.5px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:4px;min-height:96px}.stinfo b{font-family:'Space Grotesk',Arial,sans-serif;font-size:20px}.stinfo span{color:var(--muted);font-size:15px}.stinfo a{color:var(--gold-ink);font-weight:600}
 .posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.post{display:flex;flex-direction:column;gap:10px;padding:22px;border:1.5px solid var(--line);border-radius:14px;text-decoration:none;background:var(--card)}.post:hover{border-color:var(--gold)}.post span{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-ink)}.post b{font-family:'Space Grotesk',Arial,sans-serif;font-size:20px;line-height:1.25}.post i{font-style:normal;margin-top:auto;color:var(--gold-ink);font-weight:600}
 .book{max-width:720px;margin:28px auto 0;text-align:left;background:#0E2018;border:1.5px solid var(--gold);border-radius:14px;padding:22px}.book h3{color:var(--frost);font-size:24px;margin-bottom:6px}.book p{margin:0 0 14px;color:#DCE2DC}.bookframe iframe{width:100%;height:640px;border:0;border-radius:10px;background:#fff}
@@ -467,7 +467,7 @@ io(document.getElementById('usmap'),async()=>{const box=document.getElementById(
  const pick=el=>{cur&&cur.classList.remove('on');cur=el;el.classList.add('on');el.parentNode.insertBefore(el,el.parentNode.lastChild);const c=el.dataset.s;
   info.innerHTML='<b>'+ST[c]+'</b><span>'+LBL[el.getAttribute('class').split(' ')[0]]+'</span>'+(NOTE[c]?'<span>'+NOTE[c]+'</span>':'')};
  const svg=box.querySelector('svg'),NS='http://www.w3.org/2000/svg',g=document.createElementNS(NS,'g');g.setAttribute('aria-hidden','true');
- for(const [c,[x,y]] of Object.entries(BOOTS)){const d=document.createElementNS(NS,'circle');d.setAttribute('class','boot');d.setAttribute('cx',x);d.setAttribute('cy',y);d.setAttribute('r',8);g.appendChild(d);
+ for(const [c,[x,y]] of Object.entries(BOOTS)){for(const [k,r] of [['bootedge',10.5],['boot',8]]){const d=document.createElementNS(NS,'circle');d.setAttribute('class',k);d.setAttribute('cx',x);d.setAttribute('cy',y);d.setAttribute('r',r);g.appendChild(d)}
   const st=svg.querySelector('[data-s='+c+']');st&&st.setAttribute('aria-label',ST[c]+', we have people on the ground')}
  svg.appendChild(g);
  box.addEventListener('click',e=>{const t=e.target.closest('[data-s]');t&&pick(t)});
