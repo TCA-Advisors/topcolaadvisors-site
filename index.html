@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#12291F">
 <meta property="og:type" content="website">
 <meta property="og:title" content="TCA | Top Cola Advisors">
-<meta property="og:description" content="New Jersey cannabis consulting: build a cannabis business with us, or bring us in to run yours.">
+<meta property="og:description" content="New Jersey cannabis consulting: build your cannabis venture with us, or bring us in to run it.">
 <meta property="og:url" content="https://topcola.co/">
 <meta property="og:image" content="https://topcola.co/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -145,6 +145,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 /* TCA cursor */
 html{cursor:url(/assets/cursor.svg) 16 9,auto}a,button,summary,label,select,[role=tab],[role=button],input[type=submit],input[type=checkbox],input[type=radio],input[type=file],.usmap path[data-s]{cursor:url(/assets/cursor-link.svg) 16 9,pointer!important}input:not([type]),input[type=text],input[type=email],input[type=tel],input[type=url],input[type=number],textarea{cursor:text!important}
+.hero h1 .rot{display:inline-block;color:var(--gold);transition:opacity .35s ease,transform .35s ease}.hero h1 .rot.out{opacity:0;transform:translateY(-.35em)}.hero h1 .rot.in{opacity:0;transform:translateY(.35em);transition:none}
+.hero,.contact,.va,.path.dark{position:relative;overflow:hidden;isolation:isolate}.hero>*,.contact>*,.va>*,.path.dark>*{position:relative;z-index:1}.hero::before,.contact::before,.va::before,.path.dark::before{content:'';position:absolute;inset:-30%;z-index:0;pointer-events:none;background:radial-gradient(closest-side,rgba(212,175,90,.16),transparent) 18% 30%/45% 45% no-repeat,radial-gradient(closest-side,rgba(61,140,95,.28),transparent) 78% 65%/55% 55% no-repeat,radial-gradient(closest-side,rgba(212,175,90,.10),transparent) 60% 15%/35% 35% no-repeat;animation:tcaGlow 18s ease-in-out infinite alternate}.hero::after,.contact::after,.va::after,.path.dark::after{content:'';position:absolute;inset:0;z-index:0;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cg fill='none' stroke='%23D4AF5A' stroke-width='4' stroke-linecap='round' stroke-linejoin='round' opacity='.09'%3E%3Cpolyline points='22,40 35,32 48,40'/%3E%3Cpolyline points='92,110 105,102 118,110'/%3E%3C/g%3E%3Cg fill='none' stroke='%23F4F1E8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' opacity='.05'%3E%3Cpolyline points='88,36 98,30 108,36'/%3E%3Cpolyline points='18,104 28,98 38,104'/%3E%3C/g%3E%3C/svg%3E") 0 0/140px 140px repeat;animation:tcaDrift 24s linear infinite;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 25%,#000 75%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 25%,#000 75%,transparent)}@keyframes tcaGlow{0%{transform:translate(0,0) rotate(0) scale(1)}50%{transform:translate(6%,-4%) rotate(8deg) scale(1.08)}100%{transform:translate(-5%,5%) rotate(-6deg) scale(1.02)}}@keyframes tcaDrift{from{background-position:0 0}to{background-position:0 -280px}}
 </style>
 <script src="/assets/cursor.js" defer></script>
 </head>
@@ -170,7 +172,7 @@ html{cursor:url(/assets/cursor.svg) 16 9,auto}a,button,summary,label,select,[rol
 <section class="hero">
 <div class="wrap">
 <div>
-<h1>Build a cannabis business with us, or bring us in to run yours.</h1>
+<h1 aria-label="Build your cannabis venture with us, or bring us in to run it."><span aria-hidden="true">Build your cannabis <span class="rot" id="rot">venture</span> with us, or bring us in to run it.</span></h1>
 <p>Dispensaries, cultivation and manufacturing. We've taken New Jersey dispensaries from township approval to opening day and beyond, and built a licensed manufacturing facility. Now we do it with you.</p>
 <div class="ctas"><a class="btn" href="#contact">Book a first call</a><a class="btn ghost" href="#virginia">Virginia applications</a></div>
 </div>
@@ -468,6 +470,9 @@ io(document.getElementById('software'),()=>htabs.forEach(t=>{const i=new Image()
 // Booking calendar (Google Calendar appointment page on info@topcola.co)
 const BOOKING_URL="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3oSDKdCRDdcDOnjLDdBx3Ugz8FZrnSt7xKyU32EBbPkdTgcKaE8_NX64arXMPwMbuITpPqZDwa";
 function showBooking(){if(!BOOKING_URL)return;const b=document.getElementById('book');b.hidden=false;b.querySelector('.bookframe').innerHTML='<iframe src="'+BOOKING_URL+'?gv=true" title="Book a first call" loading="lazy"></iframe>';b.scrollIntoView({behavior:'smooth',block:'start'})}
+
+// Hero: the word after 'cannabis' rotates through what we build.
+(function(){var el=document.getElementById('rot');if(!el)return;var words=['venture','dream','dispensary','cultivation','manufacturing'],i=0;setInterval(function(){el.classList.add('out');setTimeout(function(){i=(i+1)%words.length;el.textContent=words[i];el.classList.remove('out');el.classList.add('in');void el.offsetWidth;el.classList.remove('in');},350);},2400);})();
 </script>
 </body>
 </html>
