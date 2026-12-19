@@ -132,7 +132,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 .hub{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:22px;align-items:start}.hubtabs{display:grid;gap:8px}
 .hubtabs button{all:unset;box-sizing:border-box;cursor:pointer;padding:14px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--text)}.hubtabs button b{font-family:'Space Grotesk',Arial,sans-serif;font-size:17px}
 .hubtabs button[aria-selected=true]{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}.hubtabs button:hover{border-color:var(--gold)}.hubtabs button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.hubshot{margin:0}.hubshot img{width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 18px 50px rgba(18,41,31,.22);border:1px solid var(--line);background:#F6F4EE;aspect-ratio:16/10}.hubshot figcaption{margin-top:12px;font-size:16px}
+.hubshot{margin:0}.hubshot img{width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 18px 50px rgba(18,41,31,.22);border:1px solid var(--line);background:#F6F4EE;aspect-ratio:16/9}.hubshot figcaption{margin-top:12px;font-size:16px}
 .apps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:30px}.apps div{border-top:3px solid var(--gold);padding-top:12px}.apps b{display:block;font-family:'Space Grotesk',Arial,sans-serif;font-size:18px;margin-bottom:4px}.apps span{font-size:15px;opacity:.85}
 .price ul{margin:6px 0 10px;padding-left:20px;display:grid;gap:7px;font-size:15px}.price .btn{margin-top:auto;align-self:flex-start}.btn.ghost2{background:transparent;color:var(--gold-ink);border:1.5px solid var(--gold)}.price .badge{margin:0;color:var(--ink);align-self:flex-start;background:var(--gold);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px}
 @media(max-width:860px){.hub,.apps{grid-template-columns:minmax(0,1fr)}.hubtabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -285,10 +285,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <h2>Hub – Dispo Ops: the system we run our stores on.</h2>
 <p class="lede" style="color:inherit;opacity:.85">Built inside working New Jersey dispensaries, and used every day. It's included with Consult, or $1,500 a month on its own.</p>
 <div class="hub">
-<div class="hubtabs" role="tablist" aria-label="Hub – Dispo Ops apps"><button type="button" role="tab" id="t-dashboard" aria-controls="hubshot" aria-selected="true" data-k="dashboard" data-d="Sales, margin and the day's to-dos for every store on one screen."><b>Dashboard</b></button><button type="button" role="tab" id="t-bills" aria-controls="hubshot" aria-selected="false" data-k="bills" data-d="Upload invoices, route them for owner sign-off, and run payments on schedule. Every bill tracked, nothing paid twice."><b>Bills & payables</b></button><button type="button" role="tab" id="t-purchasing" aria-controls="hubshot" aria-selected="false" data-k="purchasing" data-d="Buying plans built from real sales, stock and range checks by category, and vendor menus in one place."><b>Purchasing</b></button><button type="button" role="tab" id="t-marketing" aria-controls="hubshot" aria-selected="false" data-k="marketing" data-d="Marketing calendar, promotions and their results, paid brand pop-ups, and guest reviews."><b>Marketing</b></button><button type="button" role="tab" id="t-close" aria-controls="hubshot" aria-selected="false" data-k="close" data-d="P&L by store, card and cash reconciliation, payroll and between-store balances, closed on a checklist."><b>Month-end close</b></button><button type="button" role="tab" id="t-ask" aria-controls="hubshot" aria-selected="false" data-k="ask" data-d="An AI assistant that answers questions about your stores in plain English and drafts the work for you."><b>Ask the Hub</b></button></div>
+<div class="hubtabs" role="tablist" aria-label="Hub – Dispo Ops apps"><button type="button" role="tab" id="t-dashboard" aria-controls="hubshot" aria-selected="true" data-k="dashboard" data-d="Every store on one screen: payables, labor against budget, meeting actions, the purchasing and intake agents, and guest reviews."><b>Home</b></button><button type="button" role="tab" id="t-bills" aria-controls="hubshot" aria-selected="false" data-k="bills" data-d="Cash needed this week, what is past due, what is holding payment and who to call. Payment runs against a weekly cash limit, owner sign-off, aging by due date."><b>Accounts payable</b></button><button type="button" role="tab" id="t-intake" aria-controls="hubshot" aria-selected="false" data-k="intake" data-d="Every delivery logged against its invoice and METRC manifest, checked against the POS, with due dates set and issues flagged for the vendor."><b>Invoice intake</b></button></div>
 <div id="hubshot" role="tabpanel"><figure class="hubshot">
-<img src="/assets/hub/dashboard.webp" alt="Hub – Dispo Ops: Dashboard (sample data)" width="1920" height="1200" loading="lazy" decoding="async">
-<figcaption id="hubcap">Sales, margin and the day's to-dos for every store on one screen.</figcaption>
+<img src="/assets/hub/dashboard.webp" alt="Hub – Dispo Ops: Home, in use at our stores" width="1600" height="900" loading="lazy" decoding="async">
+<figcaption id="hubcap">Every store on one screen: payables, labor against budget, meeting actions, the purchasing and intake agents, and guest reviews.</figcaption>
 </figure></div>
 </div>
 <div class="apps">
@@ -298,7 +298,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <div><b>Finance automations</b><span>Month-end close by store, deposit and cash reconciliation, payroll roster and weekly payment runs.</span></div>
 <div class="soon"><b>Hub – Manufacturing &amp; Cultivation <em>In development</em></b><span>The same Hub, built for manufacturers and growers: batches and production runs, grow rooms and harvests, inputs and yields, and costs per unit. Want early access? <a href="#contact">Tell us</a>.</span></div>
 </div>
-<p class="fine">Screens show sample data.</p>
+<p class="fine">Real screens from the Hub, running in our stores today. Logos and store, vendor and staff names are blurred.</p>
 </div>
 </section>
 
@@ -474,7 +474,7 @@ io(document.getElementById('usmap'),async()=>{const box=document.getElementById(
 
 // Hub screenshots
 const htabs=[...document.querySelectorAll('.hubtabs button')],himg=document.querySelector('.hubshot img'),hcap=document.getElementById('hubcap');
-htabs.forEach(t=>t.addEventListener('click',()=>{htabs.forEach(x=>x.setAttribute('aria-selected',x===t));himg.src='/assets/hub/'+t.dataset.k+'.webp';himg.alt='Hub – Dispo Ops: '+t.textContent+' (sample data)';hcap.textContent=t.dataset.d}));
+htabs.forEach(t=>t.addEventListener('click',()=>{htabs.forEach(x=>x.setAttribute('aria-selected',x===t));himg.src='/assets/hub/'+t.dataset.k+'.webp';himg.alt='Hub – Dispo Ops: '+t.textContent+', in use at our stores';hcap.textContent=t.dataset.d}));
 io(document.getElementById('software'),()=>htabs.forEach(t=>{const i=new Image();i.src='/assets/hub/'+t.dataset.k+'.webp'}));
 // Booking calendar (Google Calendar appointment page on info@topcola.co)
 const BOOKING_URL="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3oSDKdCRDdcDOnjLDdBx3Ugz8FZrnSt7xKyU32EBbPkdTgcKaE8_NX64arXMPwMbuITpPqZDwa";
