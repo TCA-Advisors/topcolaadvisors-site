@@ -14,12 +14,11 @@ echo "== 2/6 Read-only GitHub key for this server"
 [ -f /root/.ssh/tca_deploy ] || ssh-keygen -q -t ed25519 -N "" -C "tca-portal-server" -f /root/.ssh/tca_deploy
 ssh-keyscan -q github.com >> /root/.ssh/known_hosts 2>/dev/null
 export GIT_SSH_COMMAND="ssh -i /root/.ssh/tca_deploy -o IdentitiesOnly=yes"
-until git ls-remote "$REPO" >/dev/null 2>&1; do
-  echo; echo "Add this key on GitHub: github.com/mihir8602/tca-portal/settings/keys > Add deploy key"
-  echo "Title: tca-portal-server. Leave 'Allow write access' OFF."; echo
-  cat /root/.ssh/tca_deploy.pub; echo
-  read -rp "Press Enter once it's added... " _
-done
+if ! git ls-remote "$REPO" >/dev/null 2>&1; then
+  echo; echo "SEND A SCREENSHOT OF THIS TO CLAUDE. Nothing to copy; just wait here."; echo
+  echo "KEY:"; sed 's/ tca-portal-server//' /root/.ssh/tca_deploy.pub | fold -w 20; echo
+  until git ls-remote "$REPO" >/dev/null 2>&1; do sleep 10; printf .; done; echo " key accepted"
+fi
 
 echo "== 3/6 Code"
 if [ -d "$APP/.git" ]; then git -C "$APP" pull -q; else git clone -q "$REPO" "$APP"; fi
@@ -28,8 +27,7 @@ git -C "$APP" config core.sshCommand "$GIT_SSH_COMMAND"
 echo "== 4/6 Settings"
 mkdir -p "$DATA" && chown 10001 "$DATA"
 if [ ! -f "$APP/.env" ]; then
-  echo "Email: type the Google app password for info@topcola.co (16 letters, it won't show)."
-  read -rsp "Or just press Enter to skip email for now: " PW; echo
+  PW=""
   PW=${PW// /}
   {
     echo "SECRET_KEY=$(openssl rand -base64 48 | tr -d '\n/+=')"
