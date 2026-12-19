@@ -12,11 +12,16 @@
 <meta property="og:title" content="TCA | Top Cola Advisors">
 <meta property="og:description" content="New Jersey cannabis consulting: build a store with us, or bring us in to run yours.">
 <meta property="og:url" content="https://topcola.co/">
+<meta property="og:image" content="https://topcola.co/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Top Cola Advisors","alternateName":"TCA","url":"https://topcola.co/","email":"info@topcola.co","sameAs":["https://www.linkedin.com/company/topcola/","https://www.instagram.com/tca.topcola/"],"description":"Cannabis consulting for New Jersey license holders, from township approval to a profitable, open store.","areaServed":[{"@type":"State","name":"New Jersey"},{"@type":"State","name":"Virginia"}]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{color-scheme:light dark;--forest:#12291F;--gold:#D4AF5A;--gold-ink:light-dark(#8A6A22,#D4AF5A);--frost:#F4F1E8;--ink:#0B0F0D;--bg:light-dark(#FFFFFF,#0B0F0D);--text:light-dark(#12291F,#F4F1E8);--muted:light-dark(#4E5A54,#B9C2BC);--line:light-dark(#DCD6C8,#2A3A32);--card:light-dark(#FFFFFF,#13201A)}
+@font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-display:swap;src:url(/assets/fonts/inter.woff2) format("woff2")}@font-face{font-family:"Space Grotesk";font-style:normal;font-weight:600 700;font-display:swap;src:url(/assets/fonts/space-grotesk.woff2) format("woff2")}@font-face{font-family:Syne;font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fonts/syne.woff2) format("woff2")}
+:root{color-scheme:light dark;--forest:#12291F;--gold:#D4AF5A;--gold-ink:light-dark(#7A5D1C,#D4AF5A);--frost:#F4F1E8;--ink:#0B0F0D;--bg:light-dark(#FFFFFF,#0B0F0D);--text:light-dark(#12291F,#F4F1E8);--muted:light-dark(#4E5A54,#B9C2BC);--line:light-dark(#DCD6C8,#2A3A32);--card:light-dark(#FFFFFF,#13201A)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--text);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -98,17 +103,44 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 .contact .mail a{color:var(--gold)}
 @media(max-width:640px){.intake .row,.intake fieldset{grid-template-columns:1fr}}
 @media(max-width:860px){.hero .wrap,.paths,.prices,.who{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.seal{max-width:260px;order:-1}.hero .wrap{padding-top:40px}nav a:not(.btn){display:none}}
+
+.steps li{padding:0}.stepbtn{all:unset;box-sizing:border-box;display:block;width:100%;height:100%;padding:18px 18px 18px;cursor:pointer;border-radius:14px;position:relative}
+.stepbtn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}.stepbtn i{position:absolute;right:16px;top:16px;font-style:normal;font-size:22px;line-height:1;color:var(--gold-ink);transition:transform .2s}
+.stepbtn[aria-expanded=true] i{transform:rotate(45deg)}.steps li:has([aria-expanded=true]){border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}.steps li:hover{border-color:var(--gold)}
+.steps li::before{margin:18px 0 0 18px}.steps li{display:flex;flex-direction:column}
+.tap{font-size:14px;opacity:.75;margin:-14px 0 16px}
+.stepdetail{margin-top:16px}.stepd{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;border:1.5px solid var(--gold);border-radius:16px;padding:28px;background:var(--card);animation:fadein .25s ease}
+.stepd h3{font-size:26px;margin-bottom:10px}.stepd ul{margin:0;padding-left:20px;display:grid;gap:8px}.sn{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-ink);margin:0 0 6px}
+.stepd .exp{background:var(--forest);color:var(--frost);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}.stepd .exp .sn{color:var(--gold)}.stepd .exp p{margin:0}
+.stepd[hidden]{display:none}@keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.va{background:var(--forest);color:var(--frost)}.va h2{color:var(--frost)}.va .kick{color:var(--gold)}.va .lede{color:#DCE2DC}
+.gtlogo{max-width:640px;margin:0 0 34px}.gtlogo img{width:100%;height:auto;display:block}
+.va .ctas{margin:0 0 30px}.vadates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 30px}.vadates div{border-left:3px solid #2BD37E;padding:4px 0 4px 14px}.vadates b{display:block;font-family:'Space Grotesk',Arial,sans-serif;font-size:20px;color:#2BD37E}.vadates span{font-size:15px;color:#DCE2DC}
+.va .path.dark{background:#0E2018;border:1px solid #2B4A3B}.va .path.light{color:var(--text)}.va .amt{font-family:'Space Grotesk',Arial,sans-serif;font-weight:700;font-size:30px}.va .path.light p{margin:0;color:var(--muted)}
+.mapwrap{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:28px;align-items:start}.map{aspect-ratio:975/610;width:100%}.maploading{color:var(--muted)}
+.usmap{width:100%;height:auto;display:block}.usmap path[data-s]{stroke:none;cursor:pointer;transition:opacity .15s}.usmap path[data-s]:hover,.usmap path[data-s]:focus{opacity:.75;outline:none}.usmap path.on{stroke:var(--text);stroke-width:2}
+.usmap .borders{stroke:var(--bg);stroke-width:1;stroke-linejoin:round}
+.adult{fill:#1F7A4D;background:#1F7A4D}.motion{fill:#D4AF5A;background:#D4AF5A}.medical{fill:#7FB89A;background:#7FB89A}.limited{fill:#C9D3CC;background:#C9D3CC}.none{fill:#8C8F8D;background:#8C8F8D}
+.legend{list-style:none;padding:0;margin:0 0 18px;display:grid;gap:8px}.legend li{display:flex;align-items:center;gap:10px;font-size:15px}.legend i{width:16px;height:16px;border-radius:4px;flex:none}
+.stinfo{border:1.5px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:4px;min-height:96px}.stinfo b{font-family:'Space Grotesk',Arial,sans-serif;font-size:20px}.stinfo span{color:var(--muted);font-size:15px}.stinfo a{color:var(--gold-ink);font-weight:600}
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.post{display:flex;flex-direction:column;gap:10px;padding:22px;border:1.5px solid var(--line);border-radius:14px;text-decoration:none;background:var(--card)}.post:hover{border-color:var(--gold)}.post span{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-ink)}.post b{font-family:'Space Grotesk',Arial,sans-serif;font-size:20px;line-height:1.25}.post i{font-style:normal;margin-top:auto;color:var(--gold-ink);font-weight:600}
+.book{max-width:720px;margin:28px auto 0;text-align:left;background:#0E2018;border:1.5px solid var(--gold);border-radius:14px;padding:22px}.book h3{color:var(--frost);font-size:24px;margin-bottom:6px}.book p{margin:0 0 14px;color:#DCE2DC}.bookframe iframe{width:100%;height:640px;border:0;border-radius:10px;background:#fff}
+@media(max-width:860px){.stepd,.mapwrap,.posts,.vadates{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.stepd{animation:none}}
 </style>
 </head>
 <body>
 <header>
 <div class="wrap">
-<a class="brand" href="#top" aria-label="TCA, Top Cola Advisors, home"><svg width="38" height="38" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="none" stroke="#D4AF5A" stroke-width="5"/><polyline points="50,40 60,34 70,40" fill="none" stroke="#D4AF5A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="45,55 60,46 75,55" fill="none" stroke="#F4F1E8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="40,70 60,58 80,70" fill="none" stroke="#F4F1E8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="35,85 60,70 85,85" fill="none" stroke="#F4F1E8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg><span style="display:flex;flex-direction:column;gap:2px"><b>TCA</b><span>TOP COLA ADVISORS</span></span></a>
+<a class="brand" href="#top" aria-label="TCA Top Cola Advisors, home"><svg width="38" height="38" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="none" stroke="#D4AF5A" stroke-width="5"/><polyline points="50,40 60,34 70,40" fill="none" stroke="#D4AF5A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="45,55 60,46 75,55" fill="none" stroke="#F4F1E8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="40,70 60,58 80,70" fill="none" stroke="#F4F1E8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="35,85 60,70 85,85" fill="none" stroke="#F4F1E8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg><span style="display:flex;flex-direction:column;gap:2px"><b>TCA</b><span>TOP COLA ADVISORS</span></span></a>
 <nav aria-label="Main">
 <a href="#services">Services</a>
 <a href="#process">Process</a>
 <a href="#virginia">Virginia</a>
 <a href="#pricing">Pricing</a>
+<a href="#map">Map</a>
+<a href="/blog/">Blog</a>
+<a href="https://apply.greentapeco.com/signin" rel="noopener">Client login</a>
 <a class="btn" href="#contact">Get in touch</a>
 </nav>
 </div>
@@ -159,11 +191,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 </div>
 </section>
 
-<section id="virginia">
+<section id="virginia" class="va">
 <div class="wrap">
+<div class="gtlogo"><img src="/assets/green-tape.svg" data-src="/assets/green-tape.svg" alt="Green Tape" width="844" height="160" loading="lazy" decoding="async"></div>
 <p class="kick">Now in Virginia</p>
 <h2>Virginia microbusiness license applications, powered by Green Tape.</h2>
-<p class="lede">Virginia's adult-use market is opening, and the application is the first test. Through our partner Green Tape, we prepare your Virginia microbusiness license application against every published rule, so nothing is missing and nothing is guessed.</p>
+<p class="lede">Virginia opens its first adult-use license applications in 2027, and the application is the first test. Through our partner Green Tape, we prepare your Virginia microbusiness license application against every published rule, so nothing is missing and nothing is guessed.</p>
+<div class="ctas"><a class="btn" href="https://apply.greentapeco.com" rel="noopener">Start your application</a><a class="btn ghost" href="https://apply.greentapeco.com/signin" rel="noopener">Green Tape client login</a></div>
+<div class="vadates">
+<div><b>1 Feb 2027</b><span>The state can start taking applications, beginning with some microbusiness applicants</span></div>
+<div><b>1 May 2027</b><span>Up to 100 microbusiness licenses can be issued, for pre-2021 hemp registrants, verified impact applicants and qualifying farmers</span></div>
+<div><b>1 Jul 2027</b><span>Retail sales are set to begin</span></div>
+</div>
 <div class="paths">
 <div class="path dark">
 <h3>What you get</h3>
@@ -177,10 +216,32 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 </div>
 <div class="path light">
 <h3>Pricing</h3>
-<div class="amt" style="font-family:'Space Grotesk',Arial,sans-serif;font-weight:700;font-size:30px;color:var(--text)">State filing fee + $1,000</div>
-<p style="margin:0;color:var(--muted)">Per application. The filing fee is set by Virginia's Cannabis Control Authority and paid to the state; our fee is $1,000 on top.</p>
-<p style="margin:0;color:var(--muted)">Applicants start at <a href="https://apply.greentapeco.com">apply.greentapeco.com</a> or email <a href="mailto:info@topcola.co">info@topcola.co</a>.</p>
-<p class="fine" style="margin:0">Preparation support, not legal advice. Your attorney should review the application before it is filed, and you sign, pay and submit it yourself.</p>
+<div class="amt">State filing fee + $1,000</div>
+<p>Per application. The filing fee is set by Virginia's Cannabis Control Authority and paid to the state; our fee is $1,000 on top.</p>
+<p>Already a client? <a href="https://apply.greentapeco.com/signin" rel="noopener">Sign in to Green Tape</a>. Questions? <a href="mailto:info@topcola.co">info@topcola.co</a>.</p>
+<p class="fine">Preparation support, not legal advice. Dates come from Virginia law and the Cannabis Control Authority and can change. Your attorney should review the application before it is filed, and you sign, pay and submit it yourself.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="map">
+<div class="wrap">
+<p class="kick">Where cannabis is legal</p>
+<h2>State-by-state cannabis status.</h2>
+<p class="lede">Tap a state to see where it stands. We work in New Jersey and Virginia today.</p>
+<div class="mapwrap">
+<div class="map" id="usmap" aria-live="polite"><p class="maploading">Loading map…</p></div>
+<div class="mapside">
+<ul class="legend">
+<li><i class="adult"></i>Adult-use legal</li>
+<li><i class="motion"></i>In motion: legal, market being set up</li>
+<li><i class="medical"></i>Medical only</li>
+<li><i class="limited"></i>Limited: low-THC or CBD only</li>
+<li><i class="none"></i>No legal program</li>
+</ul>
+<div class="stinfo" id="stinfo"><b>Pick a state</b><span>Tap or click any state on the map.</span></div>
+<p class="fine">Reviewed December 2026. Laws change often; check the state's regulator before making plans.</p>
 </div>
 </div>
 </div>
@@ -191,16 +252,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <p class="kick">The full path</p>
 <h2>Eight steps from idea to a running store.</h2>
 <p class="lede" style="color:inherit;opacity:.85">We cover every one. Join at whatever step you're on.</p>
+<p class="tap">Tap a step to see what it involves.</p>
 <ol class="steps">
-<li><b>Township approval</b><span>Local support, zoning and the municipal resolution.</span></li>
-<li><b>Licensing</b><span>State application, conditional award, conversion.</span></li>
-<li><b>Vendors</b><span>Point of sale, security, banking, insurance, suppliers.</span></li>
-<li><b>Build-out</b><span>Design and construction to state requirements.</span></li>
-<li><b>State approval</b><span>Inspection readiness and final sign-off.</span></li>
-<li><b>Opening day</b><span>Hiring, training, inventory and launch.</span></li>
-<li><b>Operations</b><span>Daily processes that keep the store profitable.</span></li>
-<li><b>Software and AI</b><span>Tools built inside a working dispensary.</span></li>
+<li><button type="button" class="stepbtn" aria-expanded="true" aria-controls="sd1"><b>Township approval</b><span>Local support, zoning and the municipal resolution.</span><i aria-hidden="true">+</i></button></li>
+<li><button type="button" class="stepbtn" aria-expanded="false" aria-controls="sd2"><b>Licensing</b><span>State application, conditional award, conversion.</span><i aria-hidden="true">+</i></button></li>
+<li><button type="button" class="stepbtn" aria-expanded="false" aria-controls="sd3"><b>Vendors</b><span>Point of sale, security, banking, insurance, suppliers.</span><i aria-hidden="true">+</i></button></li>
+<li><button type="button" class="stepbtn" aria-expanded="false" aria-controls="sd4"><b>Build-out</b><span>Design and construction to state requirements.</span><i aria-hidden="true">+</i></button></li>
+<li><button type="button" class="stepbtn" aria-expanded="false" aria-controls="sd5"><b>State approval</b><span>Inspection readiness and final sign-off.</span><i aria-hidden="true">+</i></button></li>
+<li><button type="button" class="stepbtn" aria-expanded="false" aria-controls="sd6"><b>Opening day</b><span>Hiring, training, inventory and launch.</span><i aria-hidden="true">+</i></button></li>
+<li><button type="button" class="stepbtn" aria-expanded="false" aria-controls="sd7"><b>Operations</b><span>Daily processes that keep the store profitable.</span><i aria-hidden="true">+</i></button></li>
+<li><button type="button" class="stepbtn" aria-expanded="false" aria-controls="sd8"><b>Software and AI</b><span>Tools built inside a working dispensary.</span><i aria-hidden="true">+</i></button></li>
 </ol>
+<div class="stepdetail"><div class="stepd" id="sd1" role="region" aria-label="Step 1: Township approval"><div><p class="sn">Step 1 of 8</p><h3>Township approval</h3><ul><li>Find a town that allows your license class, and a property that meets its zoning and buffer rules</li><li>Meet the mayor, council and police before you ask for anything</li><li>Prepare the presentation and the community plan</li><li>Win the resolution of support the state application needs</li></ul></div><div class="exp"><p class="sn">Where we've done it</p><p>We've won local approval in more than one South Jersey town, for retail and for manufacturing. We know what councils ask, and what makes them say no.</p><a class="btn" href="#contact">Talk to us about this step</a></div></div><div class="stepd" id="sd2" role="region" aria-label="Step 2: Licensing" hidden><div><p class="sn">Step 2 of 8</p><h3>Licensing</h3><ul><li>Ownership, disclosures and background checks</li><li>Business, security and operating plans written to the state's rules</li><li>The conditional award, then conversion to an annual license</li><li>Answering the state's deficiency notices quickly</li></ul></div><div class="exp"><p class="sn">Where we've done it</p><p>We've taken licenses from application through conversion to annual: dispensaries, and a licensed manufacturing facility.</p><a class="btn" href="#contact">Talk to us about this step</a></div></div><div class="stepd" id="sd3" role="region" aria-label="Step 3: Vendors" hidden><div><p class="sn">Step 3 of 8</p><h3>Vendors</h3><ul><li>Point of sale and state track-and-trace set up to work together</li><li>Security, cameras and alarm vendors that meet the state's rules</li><li>Cannabis-friendly banking, payments and insurance</li><li>Wholesale suppliers and brands, with terms that protect your margin</li></ul></div><div class="exp"><p class="sn">Where we've done it</p><p>We run these vendors every day in live stores, and we've switched the ones that didn't work. You get the shortlist without the trial and error.</p><a class="btn" href="#contact">Talk to us about this step</a></div></div><div class="stepd" id="sd4" role="region" aria-label="Step 4: Build-out" hidden><div><p class="sn">Step 4 of 8</p><h3>Build-out</h3><ul><li>Floor plan, vault, sales floor and secure areas</li><li>Contractor bids, schedule and budget</li><li>Camera coverage, access control and signage built to the rules</li><li>Keeping the job on schedule, because every week of delay costs rent</li></ul></div><div class="exp"><p class="sn">Where we've done it</p><p>We've built retail stores and a manufacturing facility from bare space to inspection, and managed the contractors ourselves.</p><a class="btn" href="#contact">Talk to us about this step</a></div></div><div class="stepd" id="sd5" role="region" aria-label="Step 5: State approval" hidden><div><p class="sn">Step 5 of 8</p><h3>State approval</h3><ul><li>Standard operating procedures written for your store</li><li>A mock inspection before the real one</li><li>Fixing anything open before the state walks in</li><li>Final approval to start sales</li></ul></div><div class="exp"><p class="sn">Where we've done it</p><p>We've been through state inspections for retail and manufacturing. We prepare you for what inspectors actually check.</p><a class="btn" href="#contact">Talk to us about this step</a></div></div><div class="stepd" id="sd6" role="region" aria-label="Step 6: Opening day" hidden><div><p class="sn">Step 6 of 8</p><h3>Opening day</h3><ul><li>Hiring managers and budtenders, and training them on compliance and service</li><li>The first inventory order and the opening menu</li><li>Pricing that's competitive from day one</li><li>Launch marketing that stays inside the advertising rules</li></ul></div><div class="exp"><p class="sn">Where we've done it</p><p>We've opened stores and hired and trained their teams. We know what goes wrong in the first 30 days and how to avoid it.</p><a class="btn" href="#contact">Talk to us about this step</a></div></div><div class="stepd" id="sd7" role="region" aria-label="Step 7: Operations" hidden><div><p class="sn">Step 7 of 8</p><h3>Operations</h3><ul><li>Purchasing and inventory that keep shelves full without tying up cash</li><li>Pricing and promotions that protect margin</li><li>Staffing, scheduling and payroll</li><li>Compliance reporting and month-end close</li></ul></div><div class="exp"><p class="sn">Where we've done it</p><p>We run daily operations at working dispensaries: buying, pricing, staffing, bills and monthly books. Not theory. It's what we do every week.</p><a class="btn" href="#contact">Talk to us about this step</a></div></div><div class="stepd" id="sd8" role="region" aria-label="Step 8: Software and AI" hidden><div><p class="sn">Step 8 of 8</p><h3>Software and AI</h3><ul><li>Sales and margin dashboards by store, category and brand</li><li>Purchasing and accounts payable that track every bill</li><li>Inventory and reorder tools</li><li>AI assistants that handle the busywork</li></ul></div><div class="exp"><p class="sn">Where we've done it</p><p>We built these tools for our own stores and a regulated application platform, and we use them every day. You get the same tools.</p><a class="btn" href="#contact">Talk to us about this step</a></div></div></div>
 </div>
 </section>
 
@@ -239,6 +302,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <div><b>Investors and buyers</b><p>You're backing or buying a cannabis business and want operators who've done it.</p></div>
 <div><b>Open stores</b><p>You're open and want better margins, smoother operations and better tools.</p></div>
 </div>
+</div>
+</section>
+
+<section id="blog">
+<div class="wrap">
+<p class="kick">From the blog</p>
+<h2>Notes from inside the industry.</h2>
+<div class="posts">
+<a class="post" href="/blog/nj-annual-license-next-steps/"><span>New Jersey</span><b>You have your annual license. Here's what comes next.</b><i>Read &rarr;</i></a>
+<a class="post" href="/blog/virginia-microbusiness-license-2027/"><span>Virginia</span><b>Virginia's microbusiness licenses: who can apply first, and when.</b><i>Read &rarr;</i></a>
+<a class="post" href="/blog/dispensary-opening-day-checklist/"><span>Operations</span><b>The opening-day checklist we wish we'd had.</b><i>Read &rarr;</i></a>
+</div>
+<p style="margin-top:18px"><a href="/blog/">All posts &rarr;</a></p>
 </div>
 </section>
 
@@ -292,6 +368,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <button class="btn" type="submit">Book my first call</button>
 <p class="msg" role="status" aria-live="polite"></p>
 </form>
+<div class="book" id="book" hidden><h3>Pick a time for your first call</h3><p>Choose a 20-minute slot that works for you. You'll get a calendar invite right away.</p><div class="bookframe"></div><p class="fine">Prefer not to book now? We'll reach out within one business day.</p></div>
 <p class="mail">Prefer email? <a href="mailto:info@topcola.co">info@topcola.co</a></p>
 <p class="social follow">Follow us: <a href="https://www.linkedin.com/company/topcola/" target="_blank" rel="noopener" aria-label="TCA on LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zm6.5 0h3.8v1.5h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.46h-4v-4.84c0-1.16-.02-2.64-1.61-2.64-1.61 0-1.86 1.26-1.86 2.56v4.92h-4z"/></svg><span>LinkedIn</span></a><a href="https://www.instagram.com/tca.topcola/" target="_blank" rel="noopener" aria-label="TCA on Instagram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.58 0 4.85.07 3.25.15 4.77 1.7 4.92 4.92.06 1.27.07 1.65.07 4.85s0 3.58-.07 4.85c-.15 3.22-1.66 4.77-4.92 4.92-1.27.06-1.65.07-4.85.07s-3.58 0-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.17 15.58 2.16 15.2 2.16 12s0-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33 0 7.05.07 2.7.27.27 2.69.07 7.05 0 8.33 0 8.74 0 12s0 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98C8.33 24 8.74 24 12 24s3.67 0 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s0-3.67-.07-4.95c-.2-4.35-2.62-6.78-6.98-6.98C15.67 0 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg><span>Instagram</span></a></p>
 </div>
@@ -326,8 +403,31 @@ data.needs=d.getAll('needs').join('; ');data.license=d.getAll('license').join(';
 if(!FORM_ENDPOINT){const body=Object.entries(data).map(([k,v])=>k+': '+v).join('\n')+(fin.files.length?'\n\n(Please attach your files to this email.)':'');location.href='mailto:info@topcola.co?subject='+encodeURIComponent('First call: '+(data.business||data.name))+'&body='+encodeURIComponent(body);return}
 b.disabled=true;m.textContent=fin.files.length?'Uploading…':'Sending…';
 try{const files=[];for(const x of fin.files)files.push({name:x.name,type:x.type,data:await b64(x)});data.files=JSON.stringify(files);
- await fetch(FORM_ENDPOINT,{method:'POST',mode:'no-cors',body:new URLSearchParams(data)});f.reset();fl.innerHTML='';m.textContent="Thanks! Check your inbox for our services guide. We'll reach out within one business day."}
+ await fetch(FORM_ENDPOINT,{method:'POST',mode:'no-cors',body:new URLSearchParams(data)});f.reset();fl.innerHTML='';m.textContent=BOOKING_URL?"Thanks! Check your inbox for our services guide. Now pick a time below.":"Thanks! Check your inbox for our services guide. We'll reach out within one business day.";showBooking()}
 catch(err){m.textContent='Something went wrong. Please email info@topcola.co.'}finally{b.disabled=false}});
+
+// Steps: one open at a time
+const sbtn=[...document.querySelectorAll('.stepbtn')];
+sbtn.forEach(b=>b.addEventListener('click',()=>{sbtn.forEach(x=>{const on=x===b;x.setAttribute('aria-expanded',on);document.getElementById(x.getAttribute('aria-controls')).hidden=!on});
+ if(matchMedia('(max-width:860px)').matches)document.getElementById(b.getAttribute('aria-controls')).scrollIntoView({behavior:'smooth',block:'nearest'})}));
+// Lazy work when sections come into view
+const io=(el,fn)=>{if(!el)return;if(!('IntersectionObserver' in window))return fn();const o=new IntersectionObserver(e=>{if(e[0].isIntersecting){o.disconnect();fn()}},{rootMargin:'300px'});o.observe(el)};
+// Green Tape logo animates when it scrolls into view
+const gt=document.querySelector('.gtlogo img');gt&&io(document.querySelector('.gtlogo'),()=>{gt.src=gt.dataset.src+'?play='+Date.now()});
+// Map
+const ST={AK:"Alaska",AL:"Alabama",AR:"Arkansas",AZ:"Arizona",CA:"California",CO:"Colorado",CT:"Connecticut",DC:"Washington, D.C.",DE:"Delaware",FL:"Florida",GA:"Georgia",HI:"Hawaii",IA:"Iowa",ID:"Idaho",IL:"Illinois",IN:"Indiana",KS:"Kansas",KY:"Kentucky",LA:"Louisiana",MA:"Massachusetts",MD:"Maryland",ME:"Maine",MI:"Michigan",MN:"Minnesota",MO:"Missouri",MS:"Mississippi",MT:"Montana",NC:"North Carolina",ND:"North Dakota",NE:"Nebraska",NH:"New Hampshire",NJ:"New Jersey",NM:"New Mexico",NV:"Nevada",NY:"New York",OH:"Ohio",OK:"Oklahoma",OR:"Oregon",PA:"Pennsylvania",RI:"Rhode Island",SC:"South Carolina",SD:"South Dakota",TN:"Tennessee",TX:"Texas",UT:"Utah",VA:"Virginia",VT:"Vermont",WA:"Washington",WI:"Wisconsin",WV:"West Virginia",WY:"Wyoming"};
+const LBL={adult:"Adult-use legal",motion:"In motion: legal, market being set up",medical:"Medical only",limited:"Limited: low-THC or CBD only",none:"No legal program"};
+const NOTE={NJ:'We work here: licensing, build-out and operations. <a href="#contact">Talk to us</a>',VA:'Applications open in 2027. We prepare microbusiness applications with Green Tape. <a href="#virginia">See Virginia</a>',NE:'Voters approved medical cannabis in 2024; the program is being set up.'};
+io(document.getElementById('usmap'),async()=>{const box=document.getElementById('usmap');try{const r=await fetch('/assets/us-map.svg');box.innerHTML=await r.text();
+ const info=document.getElementById('stinfo');let cur;
+ const pick=el=>{cur&&cur.classList.remove('on');cur=el;el.classList.add('on');el.parentNode.insertBefore(el,el.parentNode.lastChild);const c=el.dataset.s;
+  info.innerHTML='<b>'+ST[c]+'</b><span>'+LBL[el.getAttribute('class').split(' ')[0]]+'</span>'+(NOTE[c]?'<span>'+NOTE[c]+'</span>':'')};
+ box.addEventListener('click',e=>{const t=e.target.closest('[data-s]');t&&pick(t)});
+ box.addEventListener('keydown',e=>{const t=e.target.closest('[data-s]');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(t)}});
+ const nj=box.querySelector('[data-s=NJ]');nj&&pick(nj)}catch(e){box.innerHTML='<p class="maploading">The map could not load.</p>'}});
+// Booking calendar (Google Calendar appointment page on info@topcola.co)
+const BOOKING_URL="";
+function showBooking(){if(!BOOKING_URL)return;const b=document.getElementById('book');b.hidden=false;b.querySelector('.bookframe').innerHTML='<iframe src="'+BOOKING_URL+'?gv=true" title="Book a first call" loading="lazy"></iframe>';b.scrollIntoView({behavior:'smooth',block:'start'})}
 </script>
 </body>
 </html>
