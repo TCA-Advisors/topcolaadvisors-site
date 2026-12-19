@@ -127,15 +127,24 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 .book{max-width:720px;margin:28px auto 0;text-align:left;background:#0E2018;border:1.5px solid var(--gold);border-radius:14px;padding:22px}.book h3{color:var(--frost);font-size:24px;margin-bottom:6px}.book p{margin:0 0 14px;color:#DCE2DC}.bookframe iframe{width:100%;height:640px;border:0;border-radius:10px;background:#fff}
 @media(max-width:860px){.stepd,.mapwrap,.posts,.vadates{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.stepd{animation:none}}
+
+.hub{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:22px;align-items:start}.hubtabs{display:grid;gap:8px}
+.hubtabs button{all:unset;box-sizing:border-box;cursor:pointer;padding:14px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--text)}.hubtabs button b{font-family:'Space Grotesk',Arial,sans-serif;font-size:17px}
+.hubtabs button[aria-selected=true]{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}.hubtabs button:hover{border-color:var(--gold)}.hubtabs button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.hubshot{margin:0}.hubshot img{width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 18px 50px rgba(18,41,31,.22);border:1px solid var(--line);background:#F6F4EE;aspect-ratio:16/10}.hubshot figcaption{margin-top:12px;font-size:16px}
+.apps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:30px}.apps div{border-top:3px solid var(--gold);padding-top:12px}.apps b{display:block;font-family:'Space Grotesk',Arial,sans-serif;font-size:18px;margin-bottom:4px}.apps span{font-size:15px;opacity:.85}
+.price ul{margin:6px 0 10px;padding-left:20px;display:grid;gap:7px;font-size:15px}.price .btn{margin-top:auto;align-self:flex-start}.btn.ghost2{background:transparent;color:var(--gold-ink);border:1.5px solid var(--gold)}.price .badge{margin:0;color:var(--ink);align-self:flex-start;background:var(--gold);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 10px;border-radius:999px}
+@media(max-width:860px){.hub,.apps{grid-template-columns:minmax(0,1fr)}.hubtabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
 <header>
 <div class="wrap">
-<a class="brand" href="#top" aria-label="TCA Top Cola Advisors, home"><svg width="38" height="38" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="none" stroke="#D4AF5A" stroke-width="5"/><polyline points="50,40 60,34 70,40" fill="none" stroke="#D4AF5A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="45,55 60,46 75,55" fill="none" stroke="#F4F1E8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="40,70 60,58 80,70" fill="none" stroke="#F4F1E8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="35,85 60,70 85,85" fill="none" stroke="#F4F1E8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg><span style="display:flex;flex-direction:column;gap:2px"><b>TCA</b><span>TOP COLA ADVISORS</span></span></a>
+<a class="brand" href="#top"><svg width="38" height="38" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="none" stroke="#D4AF5A" stroke-width="5"/><polyline points="50,40 60,34 70,40" fill="none" stroke="#D4AF5A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="45,55 60,46 75,55" fill="none" stroke="#F4F1E8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="40,70 60,58 80,70" fill="none" stroke="#F4F1E8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="35,85 60,70 85,85" fill="none" stroke="#F4F1E8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg><span style="display:flex;flex-direction:column;gap:2px"><b>TCA</b><span>TOP COLA ADVISORS</span></span></a>
 <nav aria-label="Main">
 <a href="#services">Services</a>
 <a href="#process">Process</a>
+<a href="#software">Software</a>
 <a href="#virginia">Virginia</a>
 <a href="#pricing">Pricing</a>
 <a href="#map">Map</a>
@@ -267,6 +276,28 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 </div>
 </section>
 
+<section id="software">
+<div class="wrap">
+<p class="kick">The software</p>
+<h2>Hub – Dispo Ops: the system we run our stores on.</h2>
+<p class="lede" style="color:inherit;opacity:.85">Built inside working New Jersey dispensaries, and used every day. It's included with Consult, or $1,500 a month on its own.</p>
+<div class="hub">
+<div class="hubtabs" role="tablist" aria-label="Hub – Dispo Ops apps"><button type="button" role="tab" id="t-dashboard" aria-controls="hubshot" aria-selected="true" data-k="dashboard" data-d="Sales, margin and the day's to-dos for every store on one screen."><b>Dashboard</b></button><button type="button" role="tab" id="t-bills" aria-controls="hubshot" aria-selected="false" data-k="bills" data-d="Upload invoices, route them for owner sign-off, and run payments on schedule. Every bill tracked, nothing paid twice."><b>Bills & payables</b></button><button type="button" role="tab" id="t-purchasing" aria-controls="hubshot" aria-selected="false" data-k="purchasing" data-d="Buying plans built from real sales, stock and range checks by category, and vendor menus in one place."><b>Purchasing</b></button><button type="button" role="tab" id="t-marketing" aria-controls="hubshot" aria-selected="false" data-k="marketing" data-d="Marketing calendar, promotions and their results, paid brand pop-ups, and guest reviews."><b>Marketing</b></button><button type="button" role="tab" id="t-close" aria-controls="hubshot" aria-selected="false" data-k="close" data-d="P&L by store, card and cash reconciliation, payroll and between-store balances, closed on a checklist."><b>Month-end close</b></button><button type="button" role="tab" id="t-ask" aria-controls="hubshot" aria-selected="false" data-k="ask" data-d="An AI assistant that answers questions about your stores in plain English and drafts the work for you."><b>Ask the Hub</b></button></div>
+<div id="hubshot" role="tabpanel"><figure class="hubshot">
+<img src="/assets/hub/dashboard.webp" alt="Hub – Dispo Ops: Dashboard (sample data)" width="1920" height="1200" loading="lazy" decoding="async">
+<figcaption id="hubcap">Sales, margin and the day's to-dos for every store on one screen.</figcaption>
+</figure></div>
+</div>
+<div class="apps">
+<div><b>Hub – Dispo Ops</b><span>Dashboard, bills and payables, purchasing, sales and promos, marketing, team schedule and to-dos, month-end close, and the AI assistant.</span></div>
+<div><b>Green Tape</b><span>Virginia license application portal, built with our partner. Every requirement tied to the rule it comes from.</span></div>
+<div><b>Lead intake</b><span>Website intake with virus-scanned uploads, an automatic welcome packet and scheduled follow-ups. The one on this site.</span></div>
+<div><b>Finance automations</b><span>Month-end close by store, deposit and cash reconciliation, payroll roster and weekly payment runs.</span></div>
+</div>
+<p class="fine">Screens show sample data.</p>
+</div>
+</section>
+
 <section id="pricing">
 <div class="wrap">
 <p class="kick">Pricing</p>
@@ -274,22 +305,26 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <p class="lede">No long sales process. Talk to us, pick what fits, start.</p>
 <div class="prices">
 <div class="price main">
+<p class="badge">Most popular</p>
 <h3>Consult</h3>
 <div class="amt">$5,000 / mo</div>
-<p>Our team working alongside yours, plus the full software platform.</p>
+<p>Our team working alongside yours, from license to a profitable store.</p>
+<ul><li>A named advisor and a weekly working session, on-site or by video</li><li>Call, text or email us any time; we answer within one business day</li><li>Your opening plan: township, licensing, vendors, build-out and inspection, managed step by step</li><li>Vendor shortlists and help negotiating point of sale, security, banking and insurance</li><li>Procedures written for your store, and a mock inspection before the real one</li><li>A monthly review of sales, margin and costs, with a clear action list</li><li><b>Everything in Software, included</b></li></ul><a class="btn" href="#contact">Book a first call</a>
 </div>
 <div class="price">
-<h3>Software only</h3>
+<h3>Software</h3>
 <div class="amt">$1,500 / mo</div>
-<p>Every platform and AI tool, for teams that run things themselves.</p>
+<p>Hub – Dispo Ops for teams that run things themselves.</p>
+<ul><li>Every Hub app: dashboard, bills and payables, purchasing, sales and promos, marketing, team, month-end close</li><li>The AI assistant, Ask the Hub</li><li>Setup and connection to your point of sale</li><li>Training for your team</li><li>Updates and new features as we build them</li><li>Email support</li></ul><a class="btn ghost2" href="#software">See the software</a>
 </div>
 <div class="price">
 <h3>Run it</h3>
 <div class="amt" style="font-size:24px">On request</div>
 <p>We manage the store day to day and drive it to profit.</p>
+<ul><li>Day-to-day management of the store and its managers</li><li>Purchasing, pricing, staffing and payroll</li><li>Compliance and reporting to the state</li><li>Monthly books and owner reporting</li><li>Everything in Consult and Software</li></ul><a class="btn ghost2" href="#contact">Ask about pricing</a>
 </div>
 </div>
-<p class="fine">Usage-based costs such as text messaging and hosting are billed at cost.</p>
+<p class="fine">Billed monthly. Usage-based costs such as text messaging and hosting are billed at cost. Virginia applications are priced separately: state filing fee + $1,000.</p>
 </div>
 </section>
 
@@ -425,6 +460,11 @@ io(document.getElementById('usmap'),async()=>{const box=document.getElementById(
  box.addEventListener('click',e=>{const t=e.target.closest('[data-s]');t&&pick(t)});
  box.addEventListener('keydown',e=>{const t=e.target.closest('[data-s]');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(t)}});
  const nj=box.querySelector('[data-s=NJ]');nj&&pick(nj)}catch(e){box.innerHTML='<p class="maploading">The map could not load.</p>'}});
+
+// Hub screenshots
+const htabs=[...document.querySelectorAll('.hubtabs button')],himg=document.querySelector('.hubshot img'),hcap=document.getElementById('hubcap');
+htabs.forEach(t=>t.addEventListener('click',()=>{htabs.forEach(x=>x.setAttribute('aria-selected',x===t));himg.src='/assets/hub/'+t.dataset.k+'.webp';himg.alt='Hub – Dispo Ops: '+t.textContent+' (sample data)';hcap.textContent=t.dataset.d}));
+io(document.getElementById('software'),()=>htabs.forEach(t=>{const i=new Image();i.src='/assets/hub/'+t.dataset.k+'.webp'}));
 // Booking calendar (Google Calendar appointment page on info@topcola.co)
 const BOOKING_URL="";
 function showBooking(){if(!BOOKING_URL)return;const b=document.getElementById('book');b.hidden=false;b.querySelector('.bookframe').innerHTML='<iframe src="'+BOOKING_URL+'?gv=true" title="Book a first call" loading="lazy"></iframe>';b.scrollIntoView({behavior:'smooth',block:'start'})}
