@@ -153,6 +153,7 @@ html{cursor:url(/assets/cursor.svg) 16 9,auto}a,button,summary,label,select,[rol
 .person .since{display:flex;align-items:baseline;gap:10px;margin:8px 0 0;flex-direction:row-reverse;justify-content:flex-end}.person .since b{font-family:'Space Grotesk',Arial,sans-serif;font-size:44px;line-height:1;color:var(--text)}.person .since span{font-size:14px;color:var(--muted)}.team .person:not(.affil){align-items:center}@media(max-width:820px){.person .since{justify-content:center}}
 .tools{margin-top:26px}.toolrow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.tool{display:flex;flex-direction:column;gap:12px;padding:20px 24px;border-radius:14px;background:#0E2018;border:1px solid #2B4A3B;color:var(--frost);text-decoration:none}.tool:hover,.tool:focus-visible{border-color:var(--gold)}.tool img.gt{height:40px;width:auto;align-self:flex-start}.tool .pv{display:flex;align-items:center;gap:10px}.tool .pv img{border-radius:50%}.tool .pv i{font-style:normal;font-weight:700;font-size:22px;color:#C6EF4E}.tool span b{display:block;font-size:17px;margin-bottom:4px}.tool span{color:#DCE2DC;font-size:15px}@media(max-width:760px){.toolrow{grid-template-columns:minmax(0,1fr)}}.licwrap{margin-top:44px}.lich{font-size:clamp(22px,2.6vw,30px);margin-bottom:10px}.licwrap .lede{margin-bottom:20px}.lics{list-style:none;margin:0;padding:0;display:grid;gap:10px;max-width:880px}.lics details{background:var(--card);border:1px solid var(--line);border-radius:14px}.lics details[open]{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}.lics summary{list-style:none;cursor:pointer;display:flex;gap:16px;align-items:center;padding:16px 20px}.lics summary::-webkit-details-marker{display:none}.lics summary::after{content:'+';margin-left:auto;font-size:24px;color:var(--gold-ink);transition:transform .2s}.lics details[open] summary::after{transform:rotate(45deg)}.lics summary:hover{color:var(--gold-ink)}.lics summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:14px}.lt b{display:block;font-family:'Space Grotesk',Arial,sans-serif;font-size:19px}.lt span{color:var(--muted);font-size:15px}.lb{padding:0 20px 20px;display:grid;gap:12px}.lb ul{margin:0;padding-left:18px;display:grid;gap:7px;font-size:15.5px}.lb .btn{justify-self:start}
 .entry{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0 0 44px}.ent{display:flex;flex-direction:column;gap:8px;border-radius:16px;padding:22px 24px;text-decoration:none}.ent.dark{background:var(--forest);color:var(--frost)}.ent.dark span{color:#DCE2DC}.ent.light{background:var(--card);border:1.5px solid var(--line)}.ent.light span{color:var(--muted)}.ent b{font-family:'Space Grotesk',Arial,sans-serif;font-size:24px}.ent i{font-style:normal;font-weight:600;color:var(--gold);margin-top:auto}.ent.light i{color:var(--gold-ink)}.ent:hover{box-shadow:0 0 0 2px var(--gold)}.ent:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.pathwrap{margin:0 0 8px}@media(max-width:860px){.entry{grid-template-columns:minmax(0,1fr)}}
+.price .pc{margin:4px 0 0;color:var(--text);font-size:15px}.price ul.pcl{margin:0 0 10px;font-size:14.5px;color:var(--muted)}
 </style>
 <script src="/assets/track.js"></script>
 <script src="/assets/cursor.js" defer></script>
@@ -341,21 +342,21 @@ html{cursor:url(/assets/cursor.svg) 16 9,auto}a,button,summary,label,select,[rol
 <section id="pricing">
 <div class="wrap">
 <p class="kick">Pricing</p>
-<h2>Simple monthly pricing.</h2>
-<p class="lede">No long sales process. Talk to us, pick what fits, start.</p>
+<h2>Simple pricing.</h2>
+<p class="lede">Software has one monthly price. Consulting is priced after we evaluate where you are, on a free first call.</p>
 <div class="prices">
 <div class="price main">
 <p class="badge">Most popular</p>
 <h3>Consult</h3>
-<div class="amt">$5,000 / mo</div>
-<p>Our team working alongside yours, from license to a profitable store.</p>
-<ul><li>A named advisor and a weekly working session, on-site or by video</li><li>Call, text or email us any time; we answer within one business day</li><li>Your opening plan: township, licensing, vendors, build-out and inspection, managed step by step</li><li>Vendor shortlists and help negotiating point of sale, security, banking and insurance</li><li>Procedures written for your store, and a mock inspection before the real one</li><li>A monthly review of sales, margin and costs, with a clear action list</li><li><b>Everything in Software, included</b></li></ul><a class="btn" href="#contact">Book a first call</a>
+<div class="amt" style="font-size:24px">After evaluation</div>
+<p>Our team working alongside yours, from license to a profitable business. We price it once we know your license, your stage and your goals.</p>
+<ul><li>A named advisor and a weekly working session, on-site or by video</li><li>Call, text or email us any time; we answer within one business day</li><li>Your opening plan: township, licensing, vendors, build-out and inspection, managed step by step</li><li>Vendor shortlists and help negotiating point of sale, security, banking and insurance</li><li>Procedures written for your store, and a mock inspection before the real one</li><li>A monthly review of sales, margin and costs, with a clear action list</li><li><b>Everything in Software, included</b></li></ul><a class="btn" href="#contact">Book your evaluation</a>
 </div>
 <div class="price">
 <h3>Software</h3>
 <div class="amt">$1,500 / mo</div>
-<p>Hub – Dispo Ops for teams that run things themselves.</p>
-<ul><li>Every Hub app: dashboard, bills and payables, purchasing, sales and promos, marketing, team, month-end close (manufacturing and cultivation versions coming)</li><li>The AI assistant, Ask the Hub</li><li>Setup and connection to your point of sale</li><li>Training for your team</li><li>Updates and new features as we build them</li><li>Email support</li></ul><a class="btn ghost2" href="#software">See the software</a>
+<p>Hub – Dispo Ops, built and tailored to your business. The monthly fee is for us to run it; platform costs are passed through at cost.</p>
+<ul><li>Every Hub app: dashboard, bills and payables, purchasing, sales and promos, marketing, team, month-end close (manufacturing and cultivation versions coming)</li><li>The AI assistant, Ask the Hub</li><li>Setup and connection to your point of sale</li><li>Training for your team</li><li>Updates and new features as we build them</li><li>Email support</li></ul><p class="pc"><b>Plus platform costs, billed at cost:</b></p><ul class="pcl"><li>Hosting and server</li><li>Uptime monitoring</li><li>Email sending</li><li>Text messaging, per message</li><li>AI usage</li></ul><a class="btn ghost2" href="#software">See the software</a>
 </div>
 <div class="price">
 <h3>Run it</h3>
@@ -364,7 +365,7 @@ html{cursor:url(/assets/cursor.svg) 16 9,auto}a,button,summary,label,select,[rol
 <ul><li>Day-to-day management of the store and its managers</li><li>Purchasing, pricing, staffing and payroll</li><li>Compliance and reporting to the state</li><li>Monthly books and owner reporting</li><li>Everything in Consult and Software</li></ul><a class="btn ghost2" href="#contact">Ask about pricing</a>
 </div>
 </div>
-<p class="fine">Billed monthly. Usage-based costs such as text messaging and hosting are billed at cost. Virginia applications are priced separately: state filing fee + $1,000.</p>
+<p class="fine">Billed monthly. Platform costs for the software are billed at cost. Virginia applications are priced separately: state filing fee + $1,000.</p>
 </div>
 </section>
 
