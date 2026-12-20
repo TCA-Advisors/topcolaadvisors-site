@@ -469,6 +469,7 @@ html{cursor:url(/assets/cursor.svg) 16 9,auto}a,button,summary,label,select,[rol
 </footer>
 <script>
 // Intake form. FORM_ENDPOINT is the Google Apps Script web app URL (see "Intake form/SETUP.md").
+const PORTAL_CONTACT="https://portal.topcola.co/contact";
 const FORM_ENDPOINT="https://script.google.com/macros/s/AKfycbwxiLK8evsjvZXCE2F0toHL6Tju8epCXjp7G63t1MZI7CNMtuJZ06l5316eos9MaTef4w/exec";
 const OK_EXT=['pdf','jpg','jpeg','png','heic','docx','xlsx','csv','txt'],MAX_FILES=5,MAX_MB=10;
 const fin=document.getElementById('files'),fl=document.getElementById('flist');
@@ -489,6 +490,9 @@ data.needs=d.getAll('needs').join('; ');data.license=d.getAll('license').join(';
 if(window.tcaAttribution)Object.assign(data,window.tcaAttribution());
 if(!FORM_ENDPOINT){const body=Object.entries(data).map(([k,v])=>k+': '+v).join('\n')+(fin.files.length?'\n\n(Please attach your files to this email.)':'');location.href='mailto:info@topcola.co?subject='+encodeURIComponent('First call: '+(data.business||data.name))+'&body='+encodeURIComponent(body);return}
 b.disabled=true;m.textContent=fin.files.length?'Uploading…':'Sending…';
+try{const lic=d.getAll('license'),st=[...new Set(lic.map(x=>x.split(' ')[0]).filter(x=>/^[A-Z]{2}$/.test(x)))].join(', ');
+ const msg=[['Where they are',data.stage],['License',data.license],['Needs',data.needs],['Timeline',data.timeline],['Town or county',data.location],['Heard about us',data.source],['Notes',data.notes],['Files attached',fin.files.length?fin.files.length+' (sent to info@)':'']].filter(x=>x[1]).map(x=>x[0]+': '+x[1]).join('\n');
+ fetch(PORTAL_CONTACT,{method:'POST',mode:'no-cors',keepalive:true,body:new URLSearchParams({name:data.name||'',email:data.email||'',phone:data.phone||'',business:data.business||'',state:st||data.location||'',message:msg})}).catch(()=>{})}catch(_){}
 try{const files=[];for(const x of fin.files)files.push({name:x.name,type:x.type,data:await b64(x)});data.files=JSON.stringify(files);
  await fetch(FORM_ENDPOINT,{method:'POST',mode:'no-cors',body:new URLSearchParams(data)});window.tcaTrack&&tcaTrack('generate_lead',{form:'first_call',source:data.source});f.reset();fl.innerHTML='';m.textContent=BOOKING_URL?"Thanks! Check your inbox for our services guide. Now pick a time below.":"Thanks! Check your inbox for our services guide. We'll reach out within one business day.";showBooking()}
 catch(err){m.textContent='Something went wrong. Please email info@topcola.co.'}finally{b.disabled=false}});
