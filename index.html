@@ -151,7 +151,8 @@ html{cursor:url(/assets/cursor.svg) 16 9,auto}a,button,summary,label,select,[rol
 .person p.hook{font-family:'Space Grotesk',Arial,sans-serif;font-weight:700;font-size:18px;margin:0 0 6px}.person p+p{color:var(--muted);font-size:15.5px}.person{align-items:flex-start}.states{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}.states span{border:1.5px solid var(--gold);color:var(--gold-ink);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:600}
 .person.affil{grid-column:1/-1}.affil-ico{flex:none;width:150px;height:150px}.affil-ico svg{display:block;border-radius:50%}.affil-ico .n{animation:tcaPing 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.affil-ico .n:nth-of-type(2){animation-delay:.4s}.affil-ico .n:nth-of-type(3){animation-delay:.8s}.affil-ico .n:nth-of-type(4){animation-delay:1.2s}.affil-ico .n:nth-of-type(5){animation-delay:1.6s}.affil-ico .net{stroke-dasharray:6 6;animation:tcaFlow 1.6s linear infinite}@keyframes tcaPing{0%,100%{transform:scale(1);fill:#F4F1E8}50%{transform:scale(1.25);fill:#D4AF5A}}@keyframes tcaFlow{to{stroke-dashoffset:-24}}
 .person .since{display:flex;align-items:baseline;gap:10px;margin:8px 0 0;flex-direction:row-reverse;justify-content:flex-end}.person .since b{font-family:'Space Grotesk',Arial,sans-serif;font-size:44px;line-height:1;color:var(--text)}.person .since span{font-size:14px;color:var(--muted)}.team .person:not(.affil){align-items:center}@media(max-width:820px){.person .since{justify-content:center}}
-.tools{margin-top:26px}.toolrow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.tool{display:flex;flex-direction:column;gap:12px;padding:20px 24px;border-radius:14px;background:#0E2018;border:1px solid #2B4A3B;color:var(--frost);text-decoration:none}.tool:hover,.tool:focus-visible{border-color:var(--gold)}.tool img.gt{height:40px;width:auto;align-self:flex-start}.tool .pv{display:flex;align-items:center;gap:10px}.tool .pv img{border-radius:50%}.tool .pv i{font-style:normal;font-weight:700;font-size:22px;color:#C6EF4E}.tool span b{display:block;font-size:17px;margin-bottom:4px}.tool span{color:#DCE2DC;font-size:15px}@media(max-width:760px){.toolrow{grid-template-columns:minmax(0,1fr)}}</style>
+.tools{margin-top:26px}.toolrow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.tool{display:flex;flex-direction:column;gap:12px;padding:20px 24px;border-radius:14px;background:#0E2018;border:1px solid #2B4A3B;color:var(--frost);text-decoration:none}.tool:hover,.tool:focus-visible{border-color:var(--gold)}.tool img.gt{height:40px;width:auto;align-self:flex-start}.tool .pv{display:flex;align-items:center;gap:10px}.tool .pv img{border-radius:50%}.tool .pv i{font-style:normal;font-weight:700;font-size:22px;color:#C6EF4E}.tool span b{display:block;font-size:17px;margin-bottom:4px}.tool span{color:#DCE2DC;font-size:15px}@media(max-width:760px){.toolrow{grid-template-columns:minmax(0,1fr)}}.licwrap{margin-top:44px}.lich{font-size:clamp(22px,2.6vw,30px);margin-bottom:10px}.licwrap .lede{margin-bottom:20px}.lics{list-style:none;margin:0;padding:0;display:grid;gap:10px;max-width:880px}.lics details{background:var(--card);border:1px solid var(--line);border-radius:14px}.lics details[open]{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}.lics summary{list-style:none;cursor:pointer;display:flex;gap:16px;align-items:center;padding:16px 20px}.lics summary::-webkit-details-marker{display:none}.lics summary::after{content:'+';margin-left:auto;font-size:24px;color:var(--gold-ink);transition:transform .2s}.lics details[open] summary::after{transform:rotate(45deg)}.lics summary:hover{color:var(--gold-ink)}.lics summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:14px}.lt b{display:block;font-family:'Space Grotesk',Arial,sans-serif;font-size:19px}.lt span{color:var(--muted);font-size:15px}.lb{padding:0 20px 20px;display:grid;gap:12px}.lb ul{margin:0;padding-left:18px;display:grid;gap:7px;font-size:15.5px}.lb .btn{justify-self:start}
+</style>
 <script src="/assets/track.js"></script>
 <script src="/assets/cursor.js" defer></script>
 </head>
@@ -161,6 +162,7 @@ html{cursor:url(/assets/cursor.svg) 16 9,auto}a,button,summary,label,select,[rol
 <a class="brand" href="#top"><svg width="38" height="38" viewBox="0 0 120 120" aria-hidden="true"><circle class="ring" cx="60" cy="60" r="56" fill="none" stroke="#D4AF5A" stroke-width="5"/><polyline points="50,40 60,34 70,40" fill="none" stroke="#D4AF5A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="45,55 60,46 75,55" fill="none" stroke="#F4F1E8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="40,70 60,58 80,70" fill="none" stroke="#F4F1E8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="35,85 60,70 85,85" fill="none" stroke="#F4F1E8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg><span style="display:flex;flex-direction:column;gap:2px"><b>TCA</b><span>TOP COLA ADVISORS</span></span></a>
 <nav aria-label="Main">
 <a href="#services">Services</a>
+<a href="#licenses">Licenses</a>
 <a href="#process">Process</a>
 <a href="#software">Software</a>
 <a href="#pricing">Pricing</a>
@@ -193,13 +195,13 @@ html{cursor:url(/assets/cursor.svg) 16 9,auto}a,button,summary,label,select,[rol
 <div class="paths">
 <div class="path dark">
 <h3>Build it</h3>
-<p style="margin:0;color:#DCE2DC">You hold a license or are about to. We take you from concept to a profitable store.</p>
+<p style="margin:0;color:#DCE2DC">You hold a license or are about to. We take you from concept to a profitable business.</p>
 <ul>
 <li>Township approval and local zoning</li>
 <li>State licensing and conversion to annual</li>
 <li>Vendors, build-out and construction</li>
 <li>State inspection and opening day</li>
-<li>Operations until the store is profitable</li>
+<li>Operations until the business is profitable</li>
 </ul>
 </div>
 <div class="path light">
@@ -213,6 +215,90 @@ html{cursor:url(/assets/cursor.svg) 16 9,auto}a,button,summary,label,select,[rol
 <li>Strategy for growth or a sale</li>
 </ul>
 </div>
+</div>
+<div id="licenses" class="licwrap">
+<p class="kick">Every license type</p>
+<h3 class="lich">Whatever you're licensed for, we've got it covered.</h3>
+<p class="lede">From the first application to a business that runs on its own. Tap a license to see what we take on for it.</p>
+<ul class="lics">
+<li><details><summary><span class="lt"><b>Cultivation</b><span>Grows and harvests the plant.</span></span></summary><div class="lb"><ul>
+<li><strong>Licensing:</strong> state application, ownership disclosures, cultivation and security plans, canopy size, conversion to annual. Application prepared with <a href="https://greentapeco.com" rel="noopener">Green Tape</a>.</li>
+<li><strong>Local approval and site:</strong> towns that allow cultivation, zoning and buffers, power and water capacity, the resolution of support</li>
+<li><strong>Build-out:</strong> indoor, greenhouse or outdoor plan; lighting, HVAC, irrigation and odor control; contractor bids, schedule and budget</li>
+<li><strong>Compliance and SOPs:</strong> plant tagging and tracking, waste disposal, pesticides and inputs, security; a mock inspection before the real one</li>
+<li><strong>Team and training:</strong> head grower and crew hiring, safety and compliance training</li>
+<li><strong>Tech and seed-to-sale:</strong> track-and-trace set up for plants, harvests and transfers; Hub for cultivation (in development, early access)</li>
+<li><strong>Launch:</strong> genetics sourcing, first crop plan, testing, first wholesale buyers</li>
+<li><strong>Running it:</strong> yield and cost per pound, harvest calendar, pricing and selling to manufacturers and stores, state reporting</li>
+</ul><p class="rx"><strong>How deep we go:</strong> Full support, and we're building our own grow now.</p><a class="btn" href="#contact">Talk to us about cultivation</a></div></details></li>
+<li><details><summary><span class="lt"><b>Manufacturing</b><span>Turns flower into vapes, edibles, pre-rolls and concentrates.</span></span></summary><div class="lb"><ul>
+<li><strong>Licensing:</strong> state application, product and processing plans, security plan, conversion to annual. Application prepared with <a href="https://greentapeco.com" rel="noopener">Green Tape</a>.</li>
+<li><strong>Local approval and site:</strong> towns that allow manufacturing, zoning, building and fire code sign-off for extraction</li>
+<li><strong>Build-out:</strong> extraction, infusion and packaging rooms; equipment selection; ventilation and safety systems; contractor bids and schedule</li>
+<li><strong>Compliance and SOPs:</strong> extraction, edibles, packaging and labeling, batch records, recalls and waste; a mock inspection</li>
+<li><strong>Team and training:</strong> production lead and technicians, equipment safety and clean-room practices</li>
+<li><strong>Tech and seed-to-sale:</strong> batch and production tracking in track-and-trace; Hub for manufacturing (in development, early access)</li>
+<li><strong>Launch:</strong> product lineup, sourcing flower and biomass, lab testing, packaging and labels, first store accounts</li>
+<li><strong>Running it:</strong> cost per unit, yields, wholesale pricing, store accounts, white-label and brand deals</li>
+</ul><p class="rx"><strong>How deep we go:</strong> We've done it ourselves and built a licensed manufacturing facility.</p><a class="btn" href="#contact">Talk to us about manufacturing</a></div></details></li>
+<li><details><summary><span class="lt"><b>Distribution and wholesale</b><span>Moves and resells product between licensees.</span></span></summary><div class="lb"><ul>
+<li><strong>Licensing:</strong> state application, ownership disclosures, transport and security plans, conversion to annual. Some states license these separately; we cover both. Application prepared with <a href="https://greentapeco.com" rel="noopener">Green Tape</a>.</li>
+<li><strong>Local approval and site:</strong> towns that allow the license, warehouse zoning, the resolution of support</li>
+<li><strong>Build-out:</strong> secure storage and vault, loading area, cameras and access control, vehicles that meet transport rules</li>
+<li><strong>Compliance and SOPs:</strong> manifests, chain of custody, route and vehicle procedures, cash and product handling</li>
+<li><strong>Team and training:</strong> drivers and warehouse staff, background checks, transport and safety training</li>
+<li><strong>Tech and seed-to-sale:</strong> track-and-trace transfers, route planning, inventory and invoicing</li>
+<li><strong>Launch:</strong> first supply and carrier agreements with growers, manufacturers and stores</li>
+<li><strong>Running it:</strong> cost per route, wholesale margins, account growth, state reporting</li>
+</ul><p class="rx"><strong>How deep we go:</strong> Full support, with our affiliate network.</p><a class="btn" href="#contact">Talk to us about distribution</a></div></details></li>
+<li><details><summary><span class="lt"><b>Delivery</b><span>Brings orders from a store to the customer's door.</span></span></summary><div class="lb"><ul>
+<li><strong>Licensing:</strong> state application, delivery and security plans, conversion to annual. Application prepared with <a href="https://greentapeco.com" rel="noopener">Green Tape</a>.</li>
+<li><strong>Local approval and site:</strong> towns that allow delivery, a base location, local sign-off</li>
+<li><strong>Build-out:</strong> vehicles, secure in-vehicle storage, GPS tracking, cameras</li>
+<li><strong>Compliance and SOPs:</strong> ID and age checks at the door, order and cash limits, manifests, delivery hours</li>
+<li><strong>Team and training:</strong> driver hiring and background checks, compliance and customer-service training</li>
+<li><strong>Tech and seed-to-sale:</strong> online ordering, dispatch and routing, point of sale and track-and-trace connected</li>
+<li><strong>Launch:</strong> partner stores and menus, delivery zones, launch marketing inside the advertising rules</li>
+<li><strong>Running it:</strong> cost per order, routes and drive times, order volume, repeat customers</li>
+</ul><p class="rx"><strong>How deep we go:</strong> Full support, with our affiliate network.</p><a class="btn" href="#contact">Talk to us about delivery</a></div></details></li>
+<li><details><summary><span class="lt"><b>Retail</b><span>Sells to customers from a storefront.</span></span></summary><div class="lb"><p style="margin:0">Our home turf. Everything in Build it and Already open above, and all eight steps in The full path below, is our retail playbook, from the first township meeting to a line out the door.</p><ul>
+<li><strong>Licensing:</strong> application prepared with <a href="https://greentapeco.com" rel="noopener">Green Tape</a>.</li>
+<li><strong>Medical patients:</strong> card sign-ups through <a href="https://patientverde.com" rel="noopener">Patient Verde</a>.</li>
+<li><strong>Software:</strong> Hub for retail, live today.</li>
+</ul><a class="btn" href="#process">See the full path</a></div></details></li>
+<li><details><summary><span class="lt"><b>Consumption lounge</b><span>Lets customers use cannabis on site.</span></span></summary><div class="lb"><ul>
+<li><strong>Licensing:</strong> state endorsement or license, operating and security plans. Application prepared with <a href="https://greentapeco.com" rel="noopener">Green Tape</a>.</li>
+<li><strong>Local approval and site:</strong> town sign-off on on-site use, zoning, neighbors and parking</li>
+<li><strong>Build-out:</strong> ventilation and smoke control, layout and seating, separation from the sales floor</li>
+<li><strong>Compliance and SOPs:</strong> service limits, ID checks, spotting and handling overconsumption, hours and guest rules</li>
+<li><strong>Team and training:</strong> lounge staff hired and trained on responsible service</li>
+<li><strong>Tech and seed-to-sale:</strong> sales and service tracking tied to the store's point of sale</li>
+<li><strong>Launch:</strong> menu, events calendar, launch marketing inside the advertising rules</li>
+<li><strong>Running it:</strong> guest experience, events, sales per visit, safety reviews</li>
+</ul><p class="rx"><strong>How deep we go:</strong> Full support, where the state and the town allow it.</p><a class="btn" href="#contact">Talk to us about a lounge</a></div></details></li>
+<li><details><summary><span class="lt"><b>Microbusiness</b><span>Any of the above at a smaller, capped size.</span></span></summary><div class="lb"><ul>
+<li><strong>Licensing:</strong> checking eligibility and any priority programs, the state application, size limits. Application prepared with <a href="https://greentapeco.com" rel="noopener">Green Tape</a>.</li>
+<li><strong>Local approval and site:</strong> a smaller property that still meets zoning and buffers, the resolution of support</li>
+<li><strong>Build-out:</strong> a lean build plan for whatever the license covers: grow, make, sell or deliver</li>
+<li><strong>Compliance and SOPs:</strong> procedures sized to a small team, a mock inspection</li>
+<li><strong>Team and training:</strong> small-team hiring and cross-training</li>
+<li><strong>Tech and seed-to-sale:</strong> track-and-trace and point of sale set up on a small budget; Hub for retail</li>
+<li><strong>Launch:</strong> first inventory or first crop, opening plan</li>
+<li><strong>Running it:</strong> cash flow, staying inside size limits, growth or a move to a larger license</li>
+</ul><p class="rx"><strong>How deep we go:</strong> Full support, scaled to the budget.</p><a class="btn" href="#contact">Talk to us about a microbusiness</a></div></details></li>
+<li><details><summary><span class="lt"><b>Testing lab</b><span>Tests product for potency and safety.</span></span></summary><div class="lb"><ul>
+<li><strong>Licensing:</strong> state application, ownership disclosures, security plan. Application prepared with <a href="https://greentapeco.com" rel="noopener">Green Tape</a>.</li>
+<li><strong>Local approval and site:</strong> towns that allow labs, zoning, the resolution of support</li>
+<li><strong>Build-out:</strong> lab layout, sample intake and secure storage, ventilation, power and gas for the instruments, contractor bids and schedule</li>
+<li><strong>The science and testing:</strong> the state's required test panel (potency, pesticides, heavy metals, microbials, residual solvents and more), choosing instruments, methods and validation, sampling and chain of custody</li>
+<li><strong>Accreditation and compliance:</strong> the accreditation path the state requires, quality manual and SOPs, proficiency testing, reporting results to the state's tracking system</li>
+<li><strong>Economics:</strong> startup and instrument budget, price per test and per panel, cost per sample, break-even volume, turnaround targets</li>
+<li><strong>Team and training:</strong> lab director and analysts hired, trained on methods, safety and chain of custody</li>
+<li><strong>Running it:</strong> throughput and turnaround, instrument uptime, quality reviews, monthly numbers</li>
+<li><strong>Lead generation and business development:</strong> building the client list of growers, manufacturers and brands, outreach and sales, pricing packages, contracts, referrals through our network</li>
+</ul><p class="rx"><strong>How deep we go:</strong> Full support: the science, the economics and bringing in clients.</p><a class="btn" href="#contact">Talk to us about a lab</a></div></details></li>
+</ul>
+<p class="fine">Rules differ by state. We build every plan to your state's regulations.</p>
 </div>
 <div class="tools">
 <p class="kick">Tools we use for you</p>
