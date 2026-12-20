@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Patient Verde"><title>Patient Verde</title>
+<circle cx="50" cy="50" r="50" fill="#064A35"/>
+<circle cx="50" cy="50" r="36.5" fill="#0B6E4F"/>
+<circle cx="50" cy="50" r="44" fill="none" stroke="#C8F04D" stroke-width="2.6" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" transform="rotate(-90 50 50)"><animate attributeName="stroke-dashoffset" values="100;100;0;0;100;100" keyTimes="0;0.033;0.25;0.8;0.95;1" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.2 .75 .25 1;0 0 1 1;.5 0 .5 1;0 0 1 1"/></circle>
+<circle cx="50" cy="50" r="37.5" fill="none" stroke="#4D9BFF" stroke-width="2" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" transform="rotate(-90 50 50) scale(1 -1) translate(0 -100)"><animate attributeName="stroke-dashoffset" values="100;100;0;0;100;100" keyTimes="0;0.033;0.25;0.8;0.95;1" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;.2 .75 .25 1;0 0 1 1;.5 0 .5 1;0 0 1 1"/></circle>
+<g transform="translate(50 62)"><g transform="scale(0)"><animateTransform attributeName="transform" type="scale" values="0;0;1.1;1;1;0;0" keyTimes="0;0.242;0.288;0.308;0.75;0.8;1" dur="6s" repeatCount="indefinite"/><g transform="translate(-50 -62)">
+<path d="M50 62.5C37 60.5 32 48 34.5 32.5C45 35.5 50.5 46 50 62.5Z" fill="#C8F04D"/>
+<path d="M50 62.5C63 60.5 68 48 65.5 32.5C55 35.5 49.5 46 50 62.5Z" fill="#C8F04D"/>
+<path d="M48.6 58.5Q43 49 37 37.5M51.4 58.5Q57 49 63 37.5" fill="none" stroke="#0B6E4F" stroke-width="1.1" stroke-linecap="round"/>
+</g></g></g>
+<circle cx="50" cy="35.9" r="0" fill="#FFFFFF"><animate attributeName="r" values="0;0;5.4;4.6;4.6;0;0" keyTimes="0;0.3;0.33;0.358;0.75;0.8;1" dur="6s" repeatCount="indefinite"/></circle>
+</svg>
