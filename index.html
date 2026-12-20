@@ -102,7 +102,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 .intake .msg{margin:0;min-height:1.4em;color:var(--gold)}
 .contact .mail a{color:var(--gold)}
 @media(max-width:640px){.intake .row,.intake fieldset{grid-template-columns:1fr}}
-@media(max-width:860px){.hero .wrap,.paths,.prices,.who{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.seal{max-width:260px;order:-1}.hero .wrap{padding-top:40px}nav a:not(.btn){display:none}}
+@media(max-width:860px){.hero .wrap,.paths,.prices,.who{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.seal{max-width:260px;order:-1}.hero .wrap{padding-top:40px}nav a:not(.btn):not(.login){display:none}}
 
 .steps li{padding:0}.stepbtn{all:unset;box-sizing:border-box;display:block;width:100%;height:100%;padding:18px 18px 18px;cursor:pointer;border-radius:14px;position:relative}
 .stepbtn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}.stepbtn i{position:absolute;right:16px;top:16px;font-style:normal;font-size:22px;line-height:1;color:var(--gold-ink);transition:transform .2s}
@@ -164,14 +164,14 @@ html{cursor:url(/assets/cursor.svg) 16 9,auto}a,button,summary,label,select,[rol
 <a class="brand" href="#top"><svg width="38" height="38" viewBox="0 0 120 120" aria-hidden="true"><circle class="ring" cx="60" cy="60" r="56" fill="none" stroke="#D4AF5A" stroke-width="5"/><polyline points="50,40 60,34 70,40" fill="none" stroke="#D4AF5A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="45,55 60,46 75,55" fill="none" stroke="#F4F1E8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="40,70 60,58 80,70" fill="none" stroke="#F4F1E8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><polyline points="35,85 60,70 85,85" fill="none" stroke="#F4F1E8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg><span style="display:flex;flex-direction:column;gap:2px"><b>TCA</b><span>TOP COLA ADVISORS</span></span></a>
 <nav aria-label="Main">
 <a href="#services">Services</a>
-<a href="#licenses">Licenses</a>
-<a href="#process">Process</a>
+
+
 <a href="#software">Software</a>
 <a href="#pricing">Pricing</a>
-<a href="#map">Map</a>
-<a href="#team">Team</a>
+
+<a href="#team">Team</a><a href="#map">Map</a>
 <a href="/blog/">Blog</a>
-<a href="https://portal.topcola.co/" rel="noopener">Client login</a>
+<a class="login" href="https://portal.topcola.co/" rel="noopener">Client login</a>
 <a class="btn" href="#contact">Get in touch</a>
 </nav>
 </div>
@@ -183,32 +183,42 @@ html{cursor:url(/assets/cursor.svg) 16 9,auto}a,button,summary,label,select,[rol
 <div>
 <h1 aria-label="Build your cannabis venture with us, or bring us in to run it."><span aria-hidden="true">Build your cannabis <span class="rot" id="rot">venture</span> with us, or bring us in to run it.</span></h1>
 <p>Dispensaries, cultivation and manufacturing. We've taken dispensaries in New Jersey, New York, Connecticut and Massachusetts from township approval to opening day and beyond, and built a licensed manufacturing facility. Now we do it with you.</p>
-<div class="ctas"><a class="btn" href="#contact">Book a first call</a><a class="btn ghost" href="#process">License applications</a></div>
+<div class="ctas"><a class="btn" href="#contact">Book a first call</a><a class="btn ghost" href="#licenses">License applications</a></div>
 </div>
 <svg class="seal" viewBox="0 0 120 120" role="img" aria-label="Top Cola Advisors seal"><circle cx="60" cy="60" r="56" fill="none" stroke="#D4AF5A" stroke-width="3"/><circle class="orbit" cx="60" cy="60" r="56" fill="none" stroke="#F4F1E8" stroke-width="3.4" stroke-linecap="round" pathLength="100"/><circle class="inner" cx="60" cy="60" r="38" fill="none" stroke="#D4AF5A" stroke-width="1.5"/><defs><path id="sT" d="M14 60 A46 46 0 0 1 106 60"/><path id="sB" d="M10 60 A50 50 0 0 0 110 60"/></defs><g class="spin"><text font-family="Syne, Arial, sans-serif" font-weight="800" font-size="11" letter-spacing="3" fill="#F4F1E8"><textPath href="#sT" startOffset="50%" text-anchor="middle">TOP COLA</textPath></text><text font-family="Syne, Arial, sans-serif" font-weight="700" font-size="9" letter-spacing="3" fill="#F4F1E8"><textPath href="#sB" startOffset="50%" text-anchor="middle">ADVISORS</textPath></text></g><polyline points="50,40 60,34 70,40" fill="none" stroke="#D4AF5A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><polyline points="45,55 60,46 75,55" fill="none" stroke="#F4F1E8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><polyline points="40,70 60,58 80,70" fill="none" stroke="#F4F1E8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><polyline points="35,85 60,70 85,85" fill="none" stroke="#F4F1E8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </div>
 </section>
 
+<section class="band">
+<div class="wrap">
+<p class="kick">Who we work with</p>
+<h2>Built for people new to this industry.</h2>
+<div class="who" style="margin-top:28px">
+<div><b>New license holders</b><p>You won a conditional or annual license and need to get open before the clock runs out.</p></div>
+<div><b>Investors and buyers</b><p>You're backing or buying a cannabis business and want operators who've done it.</p></div>
+<div><b>Open stores</b><p>You're open and want better margins, smoother operations and better tools.</p></div>
+</div>
+</div>
+</section>
 <section id="services">
 <div class="wrap">
-<p class="kick">What we do</p>
-<h2>Wherever you are, we've been there.</h2>
-<p class="lede">Most new license holders lose months to steps nobody warned them about. We've done every one of them ourselves, so you don't have to learn by trial and error.</p>
-<div class="entry">
-<a class="ent dark" href="#step1" data-step="step1"><b>Building it</b><span>You hold a license or are about to. Start at step 1 and we take you to a profitable business.</span><i>Start at step 1 &rarr;</i></a>
-<a class="ent light" href="#step7" data-step="step7"><b>Already open</b><span>Your doors are open but the numbers aren't there. Jump in at step 7.</span><i>Jump to step 7 &rarr;</i></a>
-</div>
-<div id="process" class="pathwrap">
-<p class="kick">The full path</p>
-<h3 class="lich">Eight steps from idea to a running business.</h3>
-<p class="lede">We cover every one. Join at whatever step you're on. Shown here for a store; tap your license below for what changes.</p>
-<ol class="road"><li id="step1"><details open><summary><span class="rn">1</span><span class="rt"><b>Township approval</b><span>Local support, zoning and the municipal resolution.</span></span></summary><div class="rb"><ul><li>Find a town that allows your license class, and a property that meets its zoning and buffer rules</li><li>Meet the mayor, council and police before you ask for anything</li><li>Prepare the presentation and the community plan</li><li>Win the resolution of support the state application needs</li></ul><p class="rx"><strong>Where we've done it:</strong> We've won local approval in more than one South Jersey town, for retail and for manufacturing. We know what councils ask, and what makes them say no.</p><a class="btn" href="#contact">Talk to us about this step</a></div></details></li><li><details><summary><span class="rn">2</span><span class="rt"><b>Licensing</b><span>State application, conditional award, conversion.</span></span></summary><div class="rb"><ul><li>Ownership, disclosures and background checks</li><li>Business, security and operating plans written to the state's rules</li><li>The conditional award, then conversion to an annual license</li><li>Answering the state's deficiency notices quickly</li><li>License applications in any state, powered by <a href="https://greentapeco.com" rel="noopener">Green Tape</a>.</li></ul><p class="rx"><strong>Where we've done it:</strong> We've taken licenses from application through conversion to annual: dispensaries, and a licensed manufacturing facility.</p><a class="btn" href="#contact">Talk to us about this step</a></div></details></li><li><details><summary><span class="rn">3</span><span class="rt"><b>Vendors</b><span>Point of sale, security, banking, insurance, suppliers.</span></span></summary><div class="rb"><ul><li>Point of sale and state track-and-trace set up to work together</li><li>Security, cameras and alarm vendors that meet the state's rules</li><li>Cannabis-friendly banking, payments and insurance</li><li>Wholesale suppliers and brands, with terms that protect your margin</li></ul><p class="rx"><strong>Where we've done it:</strong> We run these vendors every day in live stores, and we've switched the ones that didn't work. You get the shortlist without the trial and error.</p><a class="btn" href="#contact">Talk to us about this step</a></div></details></li><li><details><summary><span class="rn">4</span><span class="rt"><b>Build-out</b><span>Design and construction to state requirements.</span></span></summary><div class="rb"><ul><li>Floor plan, vault, sales floor and secure areas</li><li>Contractor bids, schedule and budget</li><li>Camera coverage, access control and signage built to the rules</li><li>Keeping the job on schedule, because every week of delay costs rent</li></ul><p class="rx"><strong>Where we've done it:</strong> We've built retail stores and a manufacturing facility from bare space to inspection, and managed the contractors ourselves.</p><a class="btn" href="#contact">Talk to us about this step</a></div></details></li><li><details><summary><span class="rn">5</span><span class="rt"><b>State approval</b><span>Inspection readiness and final sign-off.</span></span></summary><div class="rb"><ul><li>Standard operating procedures written for your store</li><li>A mock inspection before the real one</li><li>Fixing anything open before the state walks in</li><li>Final approval to start sales</li></ul><p class="rx"><strong>Where we've done it:</strong> We've been through state inspections for retail and manufacturing. We prepare you for what inspectors actually check.</p><a class="btn" href="#contact">Talk to us about this step</a></div></details></li><li><details><summary><span class="rn">6</span><span class="rt"><b>Opening day</b><span>Hiring, training, inventory and launch.</span></span></summary><div class="rb"><ul><li>Hiring managers and budtenders, and training them on compliance and service</li><li>The first inventory order and the opening menu</li><li>Pricing that's competitive from day one</li><li>Launch marketing that stays inside the advertising rules</li></ul><p class="rx"><strong>Where we've done it:</strong> We've opened stores and hired and trained their teams. We know what goes wrong in the first 30 days and how to avoid it.</p><a class="btn" href="#contact">Talk to us about this step</a></div></details></li><li id="step7"><details><summary><span class="rn">7</span><span class="rt"><b>Operations</b><span>Daily processes that keep the store profitable.</span></span></summary><div class="rb"><ul><li>Purchasing and inventory that keep shelves full without tying up cash</li><li>Pricing and promotions that protect margin</li><li>Staffing, scheduling and payroll</li><li>Compliance reporting and month-end close</li><li>Strategy for growth or a sale</li><li>Medical card sign-ups for your patients, through <a href="https://patientverde.com" rel="noopener">Patient Verde</a>.</li></ul><p class="rx"><strong>Where we've done it:</strong> We run daily operations at working dispensaries: buying, pricing, staffing, bills and monthly books. Not theory. It's what we do every week.</p><a class="btn" href="#contact">Talk to us about this step</a></div></details></li><li><details><summary><span class="rn">8</span><span class="rt"><b>Software and AI</b><span>Tools built inside a working dispensary.</span></span></summary><div class="rb"><ul><li>Sales and margin dashboards by store, category and brand</li><li>Purchasing and accounts payable that track every bill</li><li>Inventory and reorder tools</li><li>AI assistants that handle the busywork</li></ul><p class="rx"><strong>Where we've done it:</strong> We built these tools for our own stores and a regulated application platform, and we use them every day. You get the same tools.</p><a class="btn" href="#contact">Talk to us about this step</a></div></details></li></ol>
-</div>
-<div id="licenses" class="licwrap">
-<p class="kick">Every license type</p>
-<h3 class="lich">Whatever you're licensed for, we've got it covered.</h3>
-<p class="lede">From the first application to a business that runs on its own. Tap a license to see what we take on for it.</p>
+<span id="process"></span>
+<div id="licenses" class="licwrap" style="margin-top:0">
+<p class="kick">What we do, by license</p>
+<h2>Whatever you're licensed for, we've been there.</h2>
+<p class="lede">From the first township meeting to a business that runs on its own. Tap your license to see everything we take on for it. Building one? Start at the top of your card. Already open? Go straight to Running it.</p>
 <ul class="lics">
+<li id="retail"><details open><summary><span class="lt"><b>Retail</b><span>Sells to customers from a storefront.</span></span></summary><div class="lb"><ul>
+<li><strong>Local approval and site:</strong> a town that allows retail, a property that meets zoning and buffers, meetings with the mayor, council and police, the resolution of support</li>
+<li><strong>Licensing:</strong> ownership, disclosures and background checks, business and security plans, the conditional award and conversion to annual, quick answers to deficiency notices. Application prepared with <a href="https://greentapeco.com" rel="noopener">Green Tape</a>.</li>
+<li><strong>Vendors:</strong> point of sale and track-and-trace set up to work together, security and cameras, cannabis-friendly banking and insurance, wholesale suppliers on terms that protect your margin</li>
+<li><strong>Build-out:</strong> floor plan, vault and sales floor; contractor bids, schedule and budget; cameras, access control and signage built to the rules</li>
+<li><strong>Compliance and SOPs:</strong> procedures written for your store, a mock inspection before the real one, final approval to start sales</li>
+<li><strong>Team and training:</strong> managers and budtenders hired and trained on compliance and service</li>
+<li><strong>Launch:</strong> the first inventory order and menu, pricing that's competitive from day one, launch marketing inside the advertising rules</li>
+<li><strong>Running it:</strong> purchasing and inventory, pricing and promotions, staffing and payroll, compliance reporting, month-end close, strategy for growth or a sale. Medical card sign-ups through <a href="https://patientverde.com" rel="noopener">Patient Verde</a>.</li>
+<li><strong>Software:</strong> Hub – Dispo Ops, live in our stores today. <a href="#software">See the software</a>.</li>
+</ul><p class="rx"><strong>How deep we go:</strong> Our home turf. We've taken stores from the first township meeting to a line out the door, and we run them every day.</p><a class="btn" href="#contact">Talk to us about retail</a></div></details></li>
 <li><details><summary><span class="lt"><b>Cultivation</b><span>Grows and harvests the plant.</span></span></summary><div class="lb"><ul>
 <li><strong>Licensing:</strong> state application, ownership disclosures, cultivation and security plans, canopy size, conversion to annual. Application prepared with <a href="https://greentapeco.com" rel="noopener">Green Tape</a>.</li>
 <li><strong>Local approval and site:</strong> towns that allow cultivation, zoning and buffers, power and water capacity, the resolution of support</li>
@@ -249,11 +259,6 @@ html{cursor:url(/assets/cursor.svg) 16 9,auto}a,button,summary,label,select,[rol
 <li><strong>Launch:</strong> partner stores and menus, delivery zones, launch marketing inside the advertising rules</li>
 <li><strong>Running it:</strong> cost per order, routes and drive times, order volume, repeat customers</li>
 </ul><p class="rx"><strong>How deep we go:</strong> Full support, with our affiliate network.</p><a class="btn" href="#contact">Talk to us about delivery</a></div></details></li>
-<li><details><summary><span class="lt"><b>Retail</b><span>Sells to customers from a storefront.</span></span></summary><div class="lb"><p style="margin:0">Our home turf. The eight steps above are our retail playbook, from the first township meeting to a line out the door.</p><ul>
-<li><strong>Licensing:</strong> application prepared with <a href="https://greentapeco.com" rel="noopener">Green Tape</a>.</li>
-<li><strong>Medical patients:</strong> card sign-ups through <a href="https://patientverde.com" rel="noopener">Patient Verde</a>.</li>
-<li><strong>Software:</strong> Hub for retail, live today.</li>
-</ul><a class="btn" href="#step1">See the eight steps</a></div></details></li>
 <li><details><summary><span class="lt"><b>Consumption lounge</b><span>Lets customers use cannabis on site.</span></span></summary><div class="lb"><ul>
 <li><strong>Licensing:</strong> state endorsement or license, operating and security plans. Application prepared with <a href="https://greentapeco.com" rel="noopener">Green Tape</a>.</li>
 <li><strong>Local approval and site:</strong> town sign-off on on-site use, zoning, neighbors and parking</li>
@@ -298,28 +303,7 @@ html{cursor:url(/assets/cursor.svg) 16 9,auto}a,button,summary,label,select,[rol
 </div>
 </section>
 
-<section id="map">
-<div class="wrap">
-<p class="kick">Where cannabis is legal</p>
-<h2>State-by-state cannabis status.</h2>
-<p class="lede">Tap a state to see where it stands. We have people on the ground in New Jersey, Virginia, New York, Connecticut, Massachusetts, Maine, Michigan and California.</p>
-<div class="mapwrap">
-<div class="map" id="usmap" aria-live="polite"><p class="maploading">Loading map…</p></div>
-<div class="mapside">
-<ul class="legend">
-<li><i class="adult"></i>Adult-use legal</li>
-<li><i class="motion"></i>In motion: legal, market being set up</li>
-<li><i class="medical"></i>Medical only</li>
-<li><i class="limited"></i>Limited: low-THC or CBD only</li>
-<li><i class="none"></i>No legal program</li>
-<li><i class="boots"></i>We have people on the ground</li>
-</ul>
-<div class="stinfo" id="stinfo"><b>Pick a state</b><span>Tap or click any state on the map.</span></div>
-<p class="fine">Reviewed December 2026. Laws change often; check the state's regulator before making plans.</p>
-</div>
-</div>
-</div>
-</section>
+
 
 <section id="software">
 <div class="wrap">
@@ -369,17 +353,7 @@ html{cursor:url(/assets/cursor.svg) 16 9,auto}a,button,summary,label,select,[rol
 </div>
 </section>
 
-<section class="band">
-<div class="wrap">
-<p class="kick">Who we work with</p>
-<h2>Built for people new to this industry.</h2>
-<div class="who" style="margin-top:28px">
-<div><b>New license holders</b><p>You won a conditional or annual license and need to get open before the clock runs out.</p></div>
-<div><b>Investors and buyers</b><p>You're backing or buying a cannabis business and want operators who've done it.</p></div>
-<div><b>Open stores</b><p>You're open and want better margins, smoother operations and better tools.</p></div>
-</div>
-</div>
-</section>
+
 
 <section id="team">
 <div class="wrap">
@@ -394,6 +368,28 @@ html{cursor:url(/assets/cursor.svg) 16 9,auto}a,button,summary,label,select,[rol
 </div>
 </section>
 
+<section id="map">
+<div class="wrap">
+<p class="kick">Where cannabis is legal</p>
+<h2>State-by-state cannabis status.</h2>
+<p class="lede">Tap a state to see where it stands. We have people on the ground in New Jersey, Virginia, New York, Connecticut, Massachusetts, Maine, Michigan and California.</p>
+<div class="mapwrap">
+<div class="map" id="usmap" aria-live="polite"><p class="maploading">Loading map…</p></div>
+<div class="mapside">
+<ul class="legend">
+<li><i class="adult"></i>Adult-use legal</li>
+<li><i class="motion"></i>In motion: legal, market being set up</li>
+<li><i class="medical"></i>Medical only</li>
+<li><i class="limited"></i>Limited: low-THC or CBD only</li>
+<li><i class="none"></i>No legal program</li>
+<li><i class="boots"></i>We have people on the ground</li>
+</ul>
+<div class="stinfo" id="stinfo"><b>Pick a state</b><span>Tap or click any state on the map.</span></div>
+<p class="fine">Reviewed December 2026. Laws change often; check the state's regulator before making plans.</p>
+</div>
+</div>
+</div>
+</section>
 <section id="blog">
 <div class="wrap">
 <p class="kick">From the blog</p>
@@ -532,6 +528,6 @@ function showBooking(){if(!BOOKING_URL)return;window.tcaTrack&&tcaTrack('booking
 // Hero: the word after 'cannabis' rotates through what we build.
 (function(){var el=document.getElementById('rot');if(!el)return;var words=['venture','dream','dispensary','cultivation','manufacturing'],i=0;setInterval(function(){el.classList.add('out');setTimeout(function(){i=(i+1)%words.length;el.textContent=words[i];el.classList.remove('out');el.classList.add('in');void el.offsetWidth;el.classList.remove('in');},350);},2400);})();
 </script>
-<script>{for(const a of document.querySelectorAll('.ent[data-step]'))a.addEventListener('click',()=>{const d=document.querySelector('#'+a.dataset.step+' details');if(d)d.open=true})}</script>
+<script></script>
 </body>
 </html>
