@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img">
+<style>
+.bob{animation:bob 4s ease-in-out infinite;transform-origin:120px 200px}
+.eye{animation:blink 5s infinite;transform-origin:center;transform-box:fill-box}
+.ring{transform-origin:120px 120px;animation:spin 20s linear infinite}
+.chev{animation:rise 2.4s ease-in-out infinite;transform-box:fill-box}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-4px) rotate(-1.5deg)}}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.tw{animation:tw 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.t2{animation-delay:1s}.t3{animation-delay:2s}
+@keyframes tw{0%,100%{opacity:.2;transform:scale(.6)}50%{opacity:1;transform:scale(1)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes rise{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-3px)}}
+</style>
+<circle cx="120" cy="120" r="116" fill="#12291F"/>
+<circle class="ring" cx="120" cy="120" r="110" fill="none" stroke="#D4AF5A" stroke-width="5" stroke-dasharray="560 131" stroke-linecap="round"/>
+<g fill="#D4AF5A"><path class="tw" d="M44 70 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z"/><path class="tw t2" d="M192 60 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z"/><path class="tw t3" d="M196 150 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z"/></g><clipPath id="c"><circle cx="120" cy="120" r="106"/></clipPath>
+<g clip-path="url(#c)"><g class="bob">
+<path d="M42 240 C46 190 80 172 120 172 C160 172 194 190 198 240 Z" fill="#1E4D36" stroke="#0B0F0D" stroke-width="4"/><path d="M100 174 L120 196 L140 174" fill="#F4F1E8" stroke="#0B0F0D" stroke-width="4" stroke-linejoin="round"/><path d="M120 196 L114 206 L120 232 L126 206 Z" fill="#D4AF5A" stroke="#0B0F0D" stroke-width="3" stroke-linejoin="round"/>
+<g transform="translate(144 196)"><rect x="0" y="0" width="30" height="24" rx="4" fill="#F4F1E8" stroke="#0B0F0D" stroke-width="3"/><path class="chev" d="M5 18 L12 11 L17 15 L25 6 M20 6 L25 6 L25 11" fill="none" stroke="#1E4D36" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="106" y="146" width="28" height="30" rx="10" fill="#C08A5F" stroke="#0B0F0D" stroke-width="4"/>
+<ellipse cx="74" cy="112" rx="10" ry="14" fill="#C08A5F" stroke="#0B0F0D" stroke-width="4"/>
+<ellipse cx="166" cy="112" rx="10" ry="14" fill="#C08A5F" stroke="#0B0F0D" stroke-width="4"/><path d="M72 106 Q77 112 72 118 M168 106 Q163 112 168 118" fill="none" stroke="#9A6A44" stroke-width="2.5" stroke-linecap="round"/>
+<ellipse cx="120" cy="108" rx="46" ry="54" fill="#D29C6E" stroke="#0B0F0D" stroke-width="4"/>
+<path d="M76 128 C80 150 98 162 120 162 C142 162 160 150 164 128 C156 140 146 146 136 144 Q120 140 104 144 C94 146 84 140 76 128 Z" fill="#2B1C12"/>
+<path d="M74 100 C70 70 90 48 120 48 C150 48 170 70 166 100 C160 88 150 80 136 80 C128 72 112 72 104 80 C90 80 80 88 74 100 Z" fill="#1A120C"/><path d="M98 60 Q120 52 142 60" fill="none" stroke="#3A2A1E" stroke-width="2.5" stroke-linecap="round"/>
+<ellipse class="eye" cx="102" cy="108" rx="5" ry="6.5" fill="#0B0F0D"/><ellipse class="eye" cx="138" cy="108" rx="5" ry="6.5" fill="#0B0F0D"/><path d="M92 94 Q102 88 112 93 M128 93 Q138 88 148 94" fill="none" stroke="#0B0F0D" stroke-width="5.5" stroke-linecap="round"/><path d="M118 112 Q114 126 122 128" fill="none" stroke="#0B0F0D" stroke-width="3.5" stroke-linecap="round"/><path d="M104 136 Q120 150 136 136" fill="none" stroke="#F4F1E8" stroke-width="4.5" stroke-linecap="round"/><path d="M104 136 Q120 150 136 136" fill="none" stroke="#0B0F0D" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+</g></g></svg>
