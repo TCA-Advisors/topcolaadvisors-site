@@ -32,7 +32,7 @@
 <style>
 @font-face{font-family:Inter;font-style:normal;font-weight:400 600;font-display:swap;src:url(/assets/fonts/inter.woff2) format("woff2")}@font-face{font-family:"Space Grotesk";font-style:normal;font-weight:600 700;font-display:swap;src:url(/assets/fonts/space-grotesk.woff2) format("woff2")}@font-face{font-family:Syne;font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fonts/syne.woff2) format("woff2")}
 :root{color-scheme:light dark;--forest:#12291F;--gold:#D4AF5A;--gold-ink:light-dark(#7A5D1C,#D4AF5A);--frost:#F4F1E8;--ink:#0B0F0D;--bg:light-dark(#FFFFFF,#0B0F0D);--text:light-dark(#12291F,#F4F1E8);--muted:light-dark(#4E5A54,#B9C2BC);--line:light-dark(#DCD6C8,#2A3A32);--card:light-dark(#FFFFFF,#13201A)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--text);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
@@ -62,7 +62,6 @@ section{padding:72px 0}
 h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:14px}
 .lede{color:var(--muted);max-width:40em;margin:0 0 32px}
 .band{background:var(--frost);color:var(--forest)}
-:root[data-theme=dark] .band{background:#13201A;color:var(--frost)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .band{background:#13201A;color:var(--frost)}}
 .prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .price{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:8px;color:var(--text)}
