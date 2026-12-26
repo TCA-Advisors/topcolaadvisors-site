@@ -24,7 +24,7 @@ by double-clicking a file.
 | `blog/` | The blog index and three posts. |
 | `privacy/` | Privacy notice, with the ad-tracking opt-out. |
 | `links/` | Campaign link builder for the team (UTM tags). Kept out of search: `noindex`, and `Disallow` in `robots.txt`. |
-| `assets/page.css` | The shared stylesheet for every page except the home page. |
+| `assets/page.css` | The shared stylesheet for every page except the home page, including the license pages' styles at the end. |
 | `assets/track.js` | Analytics and ad measurement (GA4, Meta pixel, Google Ads). A blank ID at the top means that tool never loads. It also keeps each visitor's ad source for 90 days and adds it to the contact form. |
 | `assets/cursor.js` | The animated TCA cursor, mouse and trackpad only. |
 | `assets/us-map.svg` | The state map, loaded by the home page at run time. Its `.borders` and `.boot` classes are styled from `index.html`. |
