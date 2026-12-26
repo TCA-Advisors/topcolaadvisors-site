@@ -35,7 +35,6 @@ by double-clicking a file.
 | `tools/check_site.py` | The link and style check (see below). |
 | `CNAME`, `.nojekyll` | GitHub Pages: the custom domain, and serve files as they are. |
 | `robots.txt`, `sitemap.xml` | For search engines. `sitemap.xml` dates are typed by hand; update them when a page changes. |
-| `setup.sh` | Served at topcola.co/setup.sh: an older copy of the client portal's server installer (the portal repository has the current one in `deploy/install.sh`). |
 | `TCA_Welcome_Packet.pdf` | The welcome packet, linked from outside the site. |
 
 Files kept on purpose although no page loads them, because outside links may use their addresses:
