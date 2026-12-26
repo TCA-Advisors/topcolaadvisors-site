@@ -32,6 +32,7 @@ by double-clicking a file.
 | `assets/hub/`, `assets/tools/` | Screens shown on the software and tool cards. |
 | `assets/partners/`, `assets/team/` | Partner logos and team portraits. |
 | `assets/og-2026-12.png` | The link-preview image every page names. |
+| `tools/check_site.py` | The link and style check (see below). |
 | `CNAME`, `.nojekyll` | GitHub Pages: the custom domain, and serve files as they are. |
 | `robots.txt`, `sitemap.xml` | For search engines. `sitemap.xml` dates are typed by hand; update them when a page changes. |
 | `setup.sh` | Served at topcola.co/setup.sh: an older copy of the client portal's server installer (the portal repository has the current one in `deploy/install.sh`). |
@@ -67,12 +68,9 @@ Services, Readiness check, Map, Blog, Book a first call.
 
 ## Checking a change
 
-There is no test suite. Before opening a pull request:
-
-1. Open every page you touched on the local server, at desktop and phone width, in light and dark.
-2. Check internal links: every `href="/..."` points at a file or folder that exists, and every `#anchor` at an
-   `id` on that page.
-3. For a style change, check the opening and closing braces in the `<style>` block still balance.
+`python3 tools/check_site.py` checks every internal link and `#anchor`, and that every style block's braces
+balance. It runs on every pull request (`.github/workflows/check.yml`). Before opening a pull request, also open
+every page you touched on the local server, at desktop and phone width, in light and dark.
 
 ## Shipping
 
